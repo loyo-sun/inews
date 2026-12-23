@@ -6,9 +6,8 @@ import { SITE_SETTINGS } from "../site.config";
 
 export async function GET(context: APIContext) {
   const blogPosts = await getCollection("blog", ({ data }) => !data.draft);
-  const projects = await getCollection("projects", ({ data }) => !data.draft);
 
-  const allEntries = [...blogPosts, ...projects].sort(
+  const allEntries = blogPosts.sort(
     (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
   );
 

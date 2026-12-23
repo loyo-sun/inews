@@ -9,29 +9,22 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import { attachMeta } from "../utils/meta";
 
 const allPosts = await getCollection("blog", ({ data }) => !data.draft);
-const allProjects = await getCollection("projects", ({ data }) => !data.draft);
 
 const sortedPosts = allPosts.sort(
     (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
 );
-const sortedProjects = allProjects.sort(
-    (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
-);
 
 const latestPosts = sortedPosts.slice(0, 3).map((post) => attachMeta(post));
-const latestProjects = sortedProjects
-    .slice(0, 2)
-    .map((project) => attachMeta(project));
 
 const featured = sortedPosts.filter(post=>selected(post.data)).slice(0,3);
 
 const hasContent =
-    featured.length > 0 || latestPosts.length > 0 || latestProjects.length > 0;
+    featured.length > 0 || latestPosts.length > 0;
 ---
 
 <BaseLayout
     title="iNews"
-    description="iNews 文章与项目精选"
+    description="每天看点认知外的东西。"
 >
     <Container class="space-y-24 py-12">
         {
@@ -50,19 +43,10 @@ const hasContent =
                         />
                     )}
 
-                    {latestProjects.length > 0 && (
-                        <ContentGrid
-                            title="最新项目"
-                            href="/inews/projects"
-                            viewAllText="查看全部项目 →"
-                            items={latestProjects}
-                            class="grid grid-cols-1 gap-8 md:grid-cols-2"
-                        />
-                    )}
                 </>
             ) : (
                 <EmptyState
-                    title="暂无内容"
+                    title="暂无文章"
                     message="欢迎稍后再来看看。"
                 />
             )

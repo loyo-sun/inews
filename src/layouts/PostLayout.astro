@@ -21,10 +21,7 @@ if(entry.collection==="blog" && (!Object.hasOwn(profiles,entry.data.authorId)||p
 
 const { Content, headings } = await render(entry);
 
-const entries =
-    entry.collection === "blog"
-        ? await getCollection("blog")
-        : await getCollection("projects");
+const entries = await getCollection("blog");
 
 const allPostsInCollection = entries.filter(e => !e.data.draft).sort((a,b) => b.data.pubDate.valueOf()-a.data.pubDate.valueOf());
 const postIndex = allPostsInCollection.findIndex((e) => e.id === entry.id);

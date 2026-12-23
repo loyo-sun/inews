@@ -67,17 +67,6 @@ const blog = defineCollection({
   }),
 });
 
-const projects = defineCollection({
-  loader: glob({ pattern: "**/*.md", base: "./src/content/projects" }),
-  schema: baseSchema.extend({
-    repoUrl: z.string().url().optional(),
-    demoUrl: z.string().url().optional(),
-    status: z
-      .enum(["completed", "in-progress", "planned"])
-      .default("completed"),
-  }),
-});
-
 const about = defineCollection({
   loader: glob({ pattern: "**/*.md", base: "./src/content/about" }),
   schema: z.object({
@@ -90,6 +79,5 @@ const about = defineCollection({
 export const collections = {
   licenses,
   blog,
-  projects,
   about,
 };

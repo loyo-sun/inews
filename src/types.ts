@@ -2,16 +2,9 @@ import type { CollectionEntry } from "astro:content";
 
 export type SiteSettings = {};
 
-export type ContentEntry =
-  | CollectionEntry<"blog">
-  | CollectionEntry<"projects">;
-
-export type AllContentEntry =
-  | CollectionEntry<"blog">
-  | CollectionEntry<"projects">
-  | CollectionEntry<"legal">;
-
-export type ContentCollections = "blog" | "projects" | "legal";
+export type ContentEntry = CollectionEntry<"blog">;
+export type AllContentEntry = ContentEntry;
+export type ContentCollections = "blog";
 
 export interface PostMeta {
   plainText: string;
