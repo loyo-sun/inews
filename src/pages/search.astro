@@ -1,17 +1,18 @@
 ---
 import "../styles/search.css";
 
+import {updates} from "../updates";
 import { getCollection } from "astro:content";
 import Container from "../components/layouts/Container.astro";
 import PageTitle from "../components/ui/PageTitle.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import PagefindSearch from "astro-pagefind/components/Search";
-const hasPosts = (await getCollection("blog", e => !e.data.draft)).length > 0;
+const hasPosts = updates.length > 0 || (await getCollection("blog", e => !e.data.draft)).length > 0;
 ---
 
 <BaseLayout
     title="搜索"
-    description="搜索 iNews 的文章。"
+    description="搜索 iNews 的文章和动态。"
 >
     <Container class="py-12">
         <PageTitle title="搜索" />
@@ -19,7 +20,7 @@ const hasPosts = (await getCollection("blog", e => !e.data.draft)).length > 0;
         {hasPosts ? <PagefindSearch
             id="search"
             className="pagefind-ui"
-            uiOptions={{ baseUrl: "/inews/", bundlePath: "/inews/pagefind/", showSubResults: true, autofocus: true, translations: {placeholder:"搜索文章", clear_search:"清空", load_more:"加载更多", search_label:"搜索", filters_label:"筛选", zero_results:"没有找到与「[SEARCH_TERM]」相关的内容", many_results:"「[SEARCH_TERM]」共找到 [COUNT] 条结果", one_result:"「[SEARCH_TERM]」共找到 1 条结果", searching:"正在搜索「[SEARCH_TERM]」", clear_filters:"清除筛选", sort_label:"排序", alt_search:"尝试搜索「[DIFFERENT_TERM]」"} }}
-        /> : <p class="mt-8">暂无可搜索的文章。</p>}
+            uiOptions={{ baseUrl: "/inews/", bundlePath: "/inews/pagefind/", showSubResults: true, autofocus: true, translations: {placeholder:"搜索文章和动态", clear_search:"清空", load_more:"加载更多", search_label:"搜索", filters_label:"筛选", zero_results:"没有找到与「[SEARCH_TERM]」相关的内容", many_results:"「[SEARCH_TERM]」共找到 [COUNT] 条结果", one_result:"「[SEARCH_TERM]」共找到 1 条结果", searching:"正在搜索「[SEARCH_TERM]」", clear_filters:"清除筛选", sort_label:"排序", alt_search:"尝试搜索「[DIFFERENT_TERM]」"} }}
+        /> : <p class="mt-8">暂无可搜索的文章和动态。</p>}
     </Container>
 </BaseLayout>

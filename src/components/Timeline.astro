@@ -1,0 +1,10 @@
+---
+import UpdateCard from "./Update.astro";
+import type {Update} from "../updates";
+interface Props {items:Update[]}
+const {items}=Astro.props;
+---
+<div class="relative divide-y divide-neutral-200 dark:divide-neutral-800">
+{items.length>1 && <div aria-hidden="true" class="absolute inset-y-10 left-[21px] w-px bg-neutral-200 dark:bg-neutral-700"></div>}
+{items.map(item=><UpdateCard {item}/>)}
+</div>

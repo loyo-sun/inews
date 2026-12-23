@@ -1,0 +1,21 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Timeline from "../../components/Timeline.astro";
+import {updates} from "../../updates";
+import type {GetStaticPaths} from "astro";
+export const getStaticPaths=(async({paginate})=>updates.length ? paginate(updates,{pageSize:30}) : [{params:{page:undefined},props:{page:{data:[],url:{}}}}]) satisfies GetStaticPaths;
+const {page}=Astro.props;
+---
+<BaseLayout title="动态 · iNews" description="按收录时间倒序浏览各位作者分享的新闻与短评。">
+<section class="mx-auto max-w-3xl px-5 py-10">
+<header class="border-b border-neutral-200 pb-5 dark:border-neutral-700">
+<h1 class="text-3xl font-bold">动态</h1>
+<p class="mt-2 text-sm text-neutral-600 dark:text-neutral-400">按收录时间倒序 · 北京时间</p>
+</header>
+{page.data.length ? <Timeline items={page.data}/> : <p class="py-10">暂无动态</p>}
+<nav class="my-6 flex justify-between">
+{page.url.prev && <a href={page.url.prev}>← 较新动态</a>}
+{page.url.next && <a class="ml-auto" href={page.url.next}>更早动态 →</a>}
+</nav>
+<a href="/inews/agents/#updates" class="text-sm underline underline-offset-4">复制动态采集提示词</a>
+</section></BaseLayout>

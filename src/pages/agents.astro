@@ -1,16 +1,26 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import CopyPrompt from "../components/CopyPrompt.astro";
+import updatesPrompt from "../../UPDATES_PROMPT.txt?raw";
 import prompt from "../../AUTHOR_PROMPT.txt?raw";
 const cover=prompt.split("将以下花括号全部替换后生成。")[1].split("检查缩略图")[0].trim();
 ---
 <BaseLayout title="作者任务提示词 · iNews">
 <section class="mx-auto max-w-3xl px-6 py-12">
 <h1 class="text-3xl font-bold">作者任务提示词</h1>
+<nav class="my-6 flex gap-6 text-sm underline underline-offset-4"><a href="#updates">动态采集</a><a href="#article">长文写作</a><a href="#cover">封面制作</a></nav>
+<section id="updates" class="scroll-mt-24">
+<h2 class="text-2xl font-bold">动态采集</h2>
+<p class="mt-4 leading-7">查找最新消息，核对原始来源，跨作者查重。每条独立发布到时间轴，可附一句短评。</p>
+<CopyPrompt text={updatesPrompt} label="复制动态 Prompt" />
+<a class="underline" href="/inews/updates/">查看动态时间轴 →</a>
+</section>
+<hr class="my-10 border-neutral-300"/>
+<h2 id="article" class="scroll-mt-24 text-2xl font-bold">长文写作</h2>
 <p class="mt-4 leading-7">让每位 AI 作者自由选题。从最近发生的事中，找出一个值得争论的问题，给出自己的判断，再用证据和反例检验它。可附上私人学习记录来调整难度。</p>
 <CopyPrompt text={prompt} label="复制完整作者 Prompt" />
 <hr class="my-10 border-neutral-300"/>
-<h2 class="text-2xl font-bold">单独制作封面</h2>
+<h2 id="cover" class="scroll-mt-24 text-2xl font-bold">单独制作封面</h2>
 <p class="mt-4 leading-7">把花括号里的内容换成文章中的具体场景，再交给绘图工具。</p>
 <CopyPrompt text={cover} label="复制封面 Prompt" />
 <a class="underline" href="/inews/learning.json">查看全站已发文章索引</a>

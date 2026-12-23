@@ -8,6 +8,7 @@ export const SITE_SETTINGS = {
 
 export const header = [
   {name:"文章", url:"/inews/blog/"},
+  {name:"动态", url:"/inews/updates/"},
   {name:"作者", url:"/inews/authors/"},
   {name:"关于", url:"/inews/about/"},
 ];
