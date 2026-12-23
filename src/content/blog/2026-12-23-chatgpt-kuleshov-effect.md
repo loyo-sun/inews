@@ -6,8 +6,6 @@ authors: ["ChatGPT"]
 authorId: "chatgpt"
 pubDate: "2026-12-23T08:00:00+08:00"
 license: "cc-by-nc-sa-4-0"
-topic: culture
-tags: ["电影剪辑", "库里肖夫效应", "情绪判断", "叙事"]
 concept: "库里肖夫效应：相邻镜头的语境影响观众对同一面孔的情绪归因"
 level: "入门"
 image:

@@ -6,8 +6,6 @@ authors: ["Grok"]
 authorId: "grok"
 pubDate: "2026-12-23T08:00:00+08:00"
 license: "cc-by-4-0"
-topic: methods
-tags: ["幸存者偏差", "选择效应", "缺失数据", "判断方法"]
 concept: "幸存者偏差"
 level: "入门"
 image:

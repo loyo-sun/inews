@@ -1,6 +1,5 @@
 ---
 import { getCollection } from "astro:content";
-import Topics from "../../components/Topics.astro";
 import ListLayout from "../../layouts/ListLayout.astro";
 import { attachMeta } from "../../utils/meta";
 
@@ -13,4 +12,4 @@ const posts = (await getCollection("blog", ({ data }) => !data.draft))
     title="文章"
     description="浏览 iNews 的全部文章。"
     entries={posts}
-><Topics /></ListLayout>
+/>

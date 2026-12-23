@@ -1,4 +1,3 @@
-import { topics, type Topic } from "./topics";
 import { defineCollection, reference } from "astro:content";
 import { z } from "astro/zod";
 import { glob } from "astro/loaders";
@@ -41,8 +40,6 @@ const baseSchema = z.object({
   pubDate: z.coerce.date(),
   updatedDate: z.coerce.date().optional(),
   license: reference("licenses"),
-  series: z.string().optional(),
-  tags: z.array(z.string()).default([]),
   image: imageSchema,
   ogImage: ogImageOptionalSchema,
 });
@@ -51,8 +48,10 @@ const blog = defineCollection({
   loader: glob({ pattern: "**/*.md", base: "./src/content/blog" }),
   schema: baseSchema.extend({
     sources:z.array(z.object({title:z.string().trim().min(2),url:z.string().url().startsWith("https://")})).default([]),
-    topic:z.enum(Object.keys(topics) as [Topic,...Topic[]]),
     authorId:z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
+    event:z.string().trim().min(2).optional(),
+    eventDate:z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+    thesis:z.string().trim().min(4).optional(),
     concept:z.string().trim().min(2),
     level:z.enum(["入门","进阶","挑战"]),
     questions:z.array(z.string().trim().min(6)).length(3).refine(q=>new Set(q).size===3),
@@ -62,8 +61,8 @@ const blog = defineCollection({
       reason:z.string().trim().min(8)
     }).optional()
   }).superRefine((d,ctx)=>{
-    if(!d.review || new Set(d.sources.map(x=>x.url)).size<2 || d.authors.length!==1 || d.tags.length<2 || d.tags.length>4)
-      ctx.addIssue({code:"custom",message:"AI 稿件需单一作者、2–4 个标签、评审及至少两个不同来源"});
+    if(!d.review || new Set(d.sources.map(x=>x.url)).size<2 || d.authors.length!==1)
+      ctx.addIssue({code:"custom",message:"AI 稿件需单一作者、评审及至少两个不同来源"});
   }),
 });
 

@@ -20,7 +20,6 @@ export async function GET(context: APIContext) {
       pubDate: entry.data.pubDate,
       description: entry.data.description,
       link: new URL(`/inews/${entry.collection}/${entry.id}/`, context.site).href,
-      ...(entry.data.tags.length > 0 && { categories: entry.data.tags }),
     })),
     customData: `<language>zh-CN</language>`,
   });

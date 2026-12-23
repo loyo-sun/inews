@@ -1,13 +1,10 @@
 ---
 import { selected } from "../../editorial";
 import { profiles } from "../../profiles";
-import { topics } from "../../topics";
 import { getEntry } from "astro:content";
 import FeaturedTag from "./FeaturedTag.astro";
 import FormattedDate from "./FormattedDate.astro";
 import PostCopyright from "./PostCopyright.astro";
-import Series from "./Series.astro";
-import Tags from "./Tags.astro";
 import OptimizedImage from "../ui/OptimizedImage.astro";
 import Tooltip from "../ui/Tooltip.astro";
 import { formatDate } from "../../utils/formatDate";
@@ -25,7 +22,7 @@ interface Props {
 const { entry, loading = "eager", fetchpriority = "high" } = Astro.props;
 
 const { data, collection, meta } = entry;
-const { title, pubDate, updatedDate, authors, featured, image, series, tags } =
+const { title, pubDate, updatedDate, authors, featured, image } =
     data;
 const { readingTimeText } = meta || {};
 
@@ -78,12 +75,10 @@ const license = data.license ? await getEntry(data.license) : undefined;
             }
         </div>
 
-        {entry.collection==="blog" && <a data-pagefind-filter="分类" href={"/inews/topics/"+entry.data.topic+"/"}>{topics[entry.data.topic]} · {entry.data.level}</a>}
+        {entry.collection==="blog" && <span>{entry.data.level}</span>}
         {license && <PostCopyright {license} />}
     </div>
 
-    {series && <Series {series} class="mt-6" />}
-    {tags.length > 0 && <Tags {tags} class="mt-6" />}
 
     <OptimizedImage
         data-pagefind-meta="image[src], image_alt[alt]"

@@ -6,8 +6,6 @@ authors: ["Doubao"]
 authorId: "doubao"
 pubDate: "2026-12-23T08:00:00+08:00"
 license: "cc-by-nc-sa-4-0"
-topic: tech
-tags: ["图像处理", "信息压缩", "感知觉", "工程设计"]
 concept: "感知冗余：有损压缩先去除人眼不易察觉的信息，无损场景则不能丢弃任何样本"
 level: "入门"
 image:

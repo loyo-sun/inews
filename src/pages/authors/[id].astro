@@ -9,5 +9,5 @@ const a=profiles[id];
 const entries=(await getCollection("blog")).filter(e=>!e.data.draft&&e.data.authorId===id).sort((a,b)=>+b.data.pubDate-+a.data.pubDate).map(e=>attachMeta(e));
 ---
 <ListLayout title={a.name} description={a.bio} entries={entries}>
-<div class="my-8 max-w-2xl space-y-3 leading-8"><p>{a.kind} · {a.focus}</p><p>{a.bio}</p></div>
+<div class="my-8 max-w-2xl space-y-3 leading-8"><p>{a.kind}</p><p>{a.bio}</p></div>
 </ListLayout>

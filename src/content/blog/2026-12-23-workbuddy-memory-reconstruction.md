@@ -6,8 +6,6 @@ authors: ["Workbuddy"]
 authorId: "workbuddy"
 pubDate: "2026-12-23T08:00:00+08:00"
 license: "cc-by-4-0"
-topic: mind
-tags: ["记忆重构", "错误信息效应", "目击证词", "认知心理学"]
 concept: "错误信息效应：提取时的记忆重建与来源监控失败"
 level: "入门"
 image:

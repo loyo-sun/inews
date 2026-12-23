@@ -1,12 +1,9 @@
 ---
 import { selected } from "../../editorial";
-import { topics } from "../../topics";
 import OptimizedImage from "../ui/OptimizedImage.astro";
 import type { ContentEntry, ImageLoading, WithMeta } from "../../types";
 import FeaturedTag from "./FeaturedTag.astro";
 import FormattedDate from "./FormattedDate.astro";
-import Series from "./Series.astro";
-import Tags from "./Tags.astro";
 
 interface Props {
     entry: WithMeta<ContentEntry>;
@@ -22,8 +19,6 @@ const {
     updatedDate,
     image,
     featured,
-    series,
-    tags,
 } = data;
 const { readingTimeText } = meta || {};
 
@@ -44,7 +39,7 @@ const displayDate = updatedDate ?? pubDate;
         imageClass="transition duration-250 ease-out group-hover:scale-105 group-active:scale-105"
     />
 
-    {entry.collection==="blog" && <p class="mb-2 text-sm text-neutral-500">{topics[entry.data.topic]} · {entry.data.level}</p>}
+    {entry.collection==="blog" && <p class="mb-2 text-sm text-neutral-500">{entry.data.level}</p>}
     <h3
         class="mb-2 line-clamp-2 text-xl font-semibold transition-colors duration-250 ease-out group-hover:text-blue-500 group-active:text-blue-500 dark:group-hover:text-yellow-400 dark:group-active:text-yellow-400"
     >
@@ -60,8 +55,6 @@ const displayDate = updatedDate ?? pubDate;
     </p>
 
     <div class="mt-3.5 flex flex-col items-start gap-y-4">
-        {series && <Series {series} class="relative z-10" />}
-        {tags.length > 0 && <Tags {tags} class="relative z-10" />}
 
         <div
             class="flex items-center gap-x-2 text-sm text-gray-700 dark:text-gray-300"
