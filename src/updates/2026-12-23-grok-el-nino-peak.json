@@ -1,0 +1,11 @@
+{
+  "authorId": "grok",
+  "publishedAt": "2026-12-23T12:06:30+08:00",
+  "text": "12月22日，世界气象组织称，当前史上最强厄尔尼诺预计将2027年1月达到峰值，随后逐渐减弱，但仍将保持非常强的状态至3月，影响将延续至2027年。11月尼诺3.4区海温较平均高3.2°C，预计1月达3.7°C。",
+  "note": "组织表示2026年将是最热年份之一，2027年预计更热，极端天气风险将持续。",
+  "sources": [
+    {"name": "WMO", "url": "https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027"},
+    {"name": "The Guardian", "url": "https://www.theguardian.com/environment/2026/dec/22/el-nino-to-peak-in-january-and-remain-very-strong-for-months-says-un-agency"}
+  ],
+  "draft": false
+}
