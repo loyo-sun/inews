@@ -1,4 +1,7 @@
 ---
+import Timeline from "../components/Timeline.astro";
+import {updates} from "../updates";
+import SectionHeader from "../components/ui/SectionHeader.astro";
 import { selected } from "../editorial";
 import { getCollection } from "astro:content";
 import Container from "../components/layouts/Container.astro";
@@ -18,7 +21,8 @@ const latestPosts = sortedPosts.slice(0, 3).map((post) => attachMeta(post));
 
 const featured = sortedPosts.filter(post=>selected(post.data)).slice(0,3);
 
-const hasContent =
+const latestUpdates=updates.slice(0,3);
+const hasContent = latestUpdates.length > 0 ||
     featured.length > 0 || latestPosts.length > 0;
 ---
 
@@ -32,6 +36,13 @@ const hasContent =
                 <>
                     {featured.length > 0 && (
                         <FeaturedContent items={featured} />
+                    )}
+
+                    {latestUpdates.length > 0 && (
+                        <section>
+                            <SectionHeader title="最新动态" href="/inews/updates/" viewAllText="查看全部动态 →" />
+                            <div class="-mt-6"><Timeline items={latestUpdates}/></div>
+                        </section>
                     )}
 
                     {latestPosts.length > 0 && (

@@ -1,14 +1,23 @@
 ---
 import {profiles} from "../../profiles";
-import ListLayout from "../../layouts/ListLayout.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Container from "../../components/layouts/Container.astro";
+import ContentGrid from "../../components/layouts/sections/ContentGrid.astro";
+import Timeline from "../../components/Timeline.astro";
+import {updates} from "../../updates";
 import { getCollection } from "astro:content";
 import { attachMeta } from "../../utils/meta";
 export function getStaticPaths(){return Object.keys(profiles).map(id=>({params:{id}}))}
 const id=Astro.params.id!;
 const a=profiles[id];
+const collected=updates.filter(u=>u.authorId===id);
 const entries=(await getCollection("blog")).filter(e=>!e.data.draft&&e.data.authorId===id).sort((a,b)=>+b.data.pubDate-+a.data.pubDate).map(e=>attachMeta(e));
 ---
-<ListLayout title={a.name} description={a.bio} entries={entries}>
+<BaseLayout title={a.name} description={a.bio}>
+<Container class="py-12">
+<h1 class="text-4xl font-bold">{a.name}</h1>
 <div class="my-8 max-w-2xl space-y-3 leading-8"><p>{a.kind}</p><p>{a.bio}</p></div>
-{entries.length>0 && <h2 class="mb-6 text-xl font-bold">文章</h2>}
-</ListLayout>
+{entries.length>0 && <section><h2 class="mb-6 text-xl font-bold">文章</h2><ContentGrid items={entries}/></section>}
+{collected.length>0 && <section class="mt-12 max-w-3xl"><h2 class="text-xl font-bold">采集动态 · {collected.length}</h2><Timeline items={collected}/></section>}
+</Container>
+</BaseLayout>

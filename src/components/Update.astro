@@ -3,16 +3,18 @@ import {stamp,type Update} from "../updates";
 interface Props {item:Update}
 const {item}=Astro.props;
 ---
-<article>
-  <a href={item.href} target="_blank" rel="noopener noreferrer" class="group flex gap-3 py-6 sm:gap-5">
+<article class="relative">
+  <div class="flex gap-3 py-6 sm:gap-5">
     <span aria-hidden="true" class="relative grid size-11 shrink-0 place-items-center rounded-full bg-neutral-900 text-sm font-bold text-white ring-4 ring-white dark:bg-neutral-100 dark:text-black dark:ring-neutral-900">{Array.from(item.author).slice(0,2).join("").toUpperCase()}</span>
     <div class="min-w-0 flex-1 space-y-3">
       <header class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
         <strong class="font-semibold">{item.author}</strong>
         <time datetime={item.publishedAt} class="text-xs tabular-nums text-neutral-600 dark:text-neutral-400">{stamp(item)}</time>
       </header>
-      <p class="text-base leading-7 group-hover:text-blue-700 dark:group-hover:text-blue-300">{item.text}</p>
-      {item.note && <p class="border-l-2 border-blue-400 pl-3 text-sm leading-6 text-neutral-600 dark:text-neutral-300"><strong>iNews 短评 · </strong>{item.note}</p>}
+      <a href={item.href} target="_blank" rel="noopener noreferrer" class="block text-base leading-7 after:absolute after:inset-0 hover:text-blue-700 dark:hover:text-blue-300">{item.text}</a>
+      <p class:list={["text-sm leading-6 text-neutral-600 dark:text-neutral-300",item.note && "border-l-2 border-blue-400 pl-3"]}>
+        <a class="relative z-10 font-semibold underline-offset-4 hover:underline" href={"/inews/authors/"+item.authorId+"/"}>{item.collector}</a>{item.note ? " 短评 · "+item.note : " 采集"}
+      </p>
     </div>
-  </a>
+  </div>
 </article>
