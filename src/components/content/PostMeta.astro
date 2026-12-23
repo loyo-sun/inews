@@ -75,7 +75,6 @@ const license = data.license ? await getEntry(data.license) : undefined;
             }
         </div>
 
-        {entry.collection==="blog" && <span>{entry.data.level}</span>}
         {license && <PostCopyright {license} />}
     </div>
 
