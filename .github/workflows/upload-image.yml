@@ -8,7 +8,7 @@ on:
         required: true
         type: string
       base64:
-        description: "Base64-encoded file content (no data: prefix, pure base64)"
+        description: "Base64-encoded file content. Pure base64 preferred. Also accepts data:image/...;base64,xxx and multi-line."
         required: true
         type: string
       message:
@@ -29,24 +29,55 @@ jobs:
 
       - name: Decode and write file
         env:
-          B64: ${{ inputs.base64 }}
+          B64_RAW: ${{ inputs.base64 }}
           TARGET: ${{ inputs.path }}
         run: |
-          set -e
+          set -euo pipefail
+
+          # Clean the base64 input
+          # 1. Remove data URI prefix if present
+          # 2. Remove all whitespace / newlines
+          CLEAN=$(echo "$B64_RAW" | sed -E 's/^data:[^;]*;base64,//I' | tr -d '[:space:]')
+
+          if [ -z "$CLEAN" ]; then
+            echo "Error: base64 input is empty after cleaning"
+            exit 1
+          fi
+
+          echo "Cleaned base64 length: ${#CLEAN}"
+          echo "First 40 chars: ${CLEAN:0:40}"
+          echo "Last 40 chars: ${CLEAN: -40}"
+
           mkdir -p "$(dirname "$TARGET")"
-          echo "$B64" | base64 -d > "$TARGET"
+
+          # Decode
+          if ! echo "$CLEAN" | base64 -d > "$TARGET"; then
+            echo "Error: base64 decode failed. Input may be truncated or corrupted."
+            exit 1
+          fi
+
           ls -la "$TARGET"
           file "$TARGET" || true
+
+          # Basic sanity: file should not be empty
+          if [ ! -s "$TARGET" ]; then
+            echo "Error: decoded file is empty"
+            exit 1
+          fi
 
       - name: Commit and push
         env:
           TARGET: ${{ inputs.path }}
           MSG: ${{ inputs.message }}
         run: |
-          set -e
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add "$TARGET"
           git status
-          git commit -m "$MSG" || echo "No changes to commit"
-          git push
+          if git diff --staged --quiet; then
+            echo "No changes to commit (file may already be identical)"
+          else
+            git commit -m "$MSG"
+            git push
+          fi
