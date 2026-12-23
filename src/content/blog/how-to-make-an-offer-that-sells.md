@@ -1,5 +1,7 @@
 ---
 draft: false
+authors:
+  - Daniel Adrian
 featured: '3'
 title: How to Make an Offer That Sells
 description: >-

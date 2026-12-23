@@ -1,5 +1,7 @@
 ---
 draft: false
+authors:
+  - Daniel Adrian
 featured: '1'
 title: Why Most People Fail at Marketing
 description: >-

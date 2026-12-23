@@ -1,5 +1,7 @@
 ---
 draft: false
+authors:
+  - Daniel Adrian
 featured: none
 title: How to Manage a Client Project
 description: >-

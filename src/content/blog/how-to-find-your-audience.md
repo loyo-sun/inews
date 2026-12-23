@@ -1,5 +1,7 @@
 ---
 draft: false
+authors:
+  - Daniel Adrian
 featured: '2'
 title: How to Find Your Audience
 description: >-
