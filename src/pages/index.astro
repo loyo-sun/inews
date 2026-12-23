@@ -32,7 +32,7 @@ const hasContent =
 
 <BaseLayout
     title="iNews"
-    description="iNews — Articles and projects."
+    description="iNews 文章与项目精选"
 >
     <Container class="space-y-24 py-12">
         {
@@ -44,18 +44,18 @@ const hasContent =
 
                     {latestPosts.length > 0 && (
                         <ContentGrid
-                            title="Latest Posts"
+                            title="最新文章"
                             href="/inews/blog"
-                            viewAllText="View all posts →"
+                            viewAllText="查看全部文章 →"
                             items={latestPosts}
                         />
                     )}
 
                     {latestProjects.length > 0 && (
                         <ContentGrid
-                            title="Latest Projects"
+                            title="最新项目"
                             href="/inews/projects"
-                            viewAllText="View all projects →"
+                            viewAllText="查看全部项目 →"
                             items={latestProjects}
                             class="grid grid-cols-1 gap-8 md:grid-cols-2"
                         />
@@ -63,8 +63,8 @@ const hasContent =
                 </>
             ) : (
                 <EmptyState
-                    title="Nothing here yet..."
-                    message="Check back soon for new items!"
+                    title="暂无内容"
+                    message="欢迎稍后再来看看。"
                 />
             )
         }

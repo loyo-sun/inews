@@ -3,158 +3,39 @@ draft: false
 authors:
   - Daniel Adrian
 featured: '1'
-title: Why Most People Fail at Marketing
-description: >-
-  Everyone is selling a magic funnel or a viral hack. The truth? Real growth
-  comes from guiding people from stranger to client, one step at a time. This
-  post breaks down the 5 simple stages and the #1 mistake that causes most
-  marketing efforts to fail.
+title: 为什么很多人做营销，却留不住客户？
+description: 从第一次见面到签约，客户要做五次不同的决定。找出他们停在哪一步，才能知道该改什么。
 pubDate: 2025-08-01T07:23:00.000Z
 license: cc-by-nc-sa-4-0
-series: marketing for beginners
-tags:
-  - marketing strategy
-  - client journey
+series: 营销入门
+tags: ["营销策略","客户旅程"]
 image:
-  src: >-
-    https://res.cloudinary.com/dellp9a4z/image/upload/v1756653540/why_most_fail_at_marketing_iropjm.webp
-  alt: >-
-    A hand-drawn illustration of a marketing funnel showing why people fail at
-    marketing. Stylized figures fall off the side of the cracked funnel, with
-    labels pointing out the mistakes: 'Pitching too early,' 'No trust,' and 'No
-    value.
+  src: https://res.cloudinary.com/dellp9a4z/image/upload/v1756653540/why_most_fail_at_marketing_iropjm.webp
+  alt: 画着营销漏斗的手绘插图，裂缝旁标注了过早推销等常见问题。
 ogImage:
-  src: https://res.cloudinary.com/dellp9a4z/image/upload/v1756653540/why_most_fail_at_marketing_iropjm.webp 
+  src: https://res.cloudinary.com/dellp9a4z/image/upload/v1756653540/why_most_fail_at_marketing_iropjm.webp
 ---
 
-## Mindset
+你刚关注一位设计师，就收到一份报价单。你连他的作品都没看过，自然不会回复。可如果你正在赶着上线新网站，已经看过他做的三个案例，收到同一份报价单时，你最想问的可能是「下周能开工吗？」
 
-### Why marketing matters
+## 为什么照搬别人的方法常常失效
 
-Let's start with what most people miss:
+有人靠每周发一封邮件获得订单，有人每天发视频也无人问津。两个人面对的读者可能处在完全不同的阶段。先想清楚读者已经知道什么，再决定邀请他做什么。
 
-> **If you can't sell it — it dies quietly.**
+## 客户从陌生到签约的五个阶段
 
-You can be the best firm in your space and still lose to a competitor who ships average work with elite marketing. Same for freelancers — skill without reach is an unseen portfolio.
+1. **陌生人**第一次看到你。用一个他正在经历的具体问题吸引注意。
+2. **读者**愿意继续看。给他一个今天就能试的方法，让他有理由回来。
+3. **社群成员**开始回应。认真回答问题，记住他遇到的困难。
+4. **潜在客户**在权衡风险。给他看处境相近的案例，说清费用和交付范围。
+5. **付费客户**决定合作。及时兑现承诺，给下次合作留下好印象。
 
-That's why marketing matters.
+## 找到中断的那一步
 
-### There Is No One-Size-Fits-All Solution
+翻出最近十次咨询，记下每个人最后做了什么。如果读者很多却没人咨询，看看文章结尾有没有合适的下一步。如果报价后总没回音，试着问问客户还有什么顾虑。
 
-You'll hear about empires built from nothing. And there's always a shiny promise: the perfect funnel, a magic ad, a copy‑paste script — boom, success.
-
-Sounds great. Rarely the full story.
-
-There are **8+ billion** people on the planet. If a single "perfect system" worked for everyone…
-
-> Wouldn't it have worked for all of them?
-
-When it doesn't, the blame lands on you:
-
-> “Didn't hustle enough.” “Didn't post enough.” “Didn't believe enough.”
-
-Nah. The problem isn't you. The problem is believing their shortcut will work for **your** goals, **your** market, and **your** capabilities.
+即便手上已有订单，也要持续接触新读者。今天刚认识你的人，可能几个月后才需要你的服务。
 
 ---
 
-## Marketing Is a Process
-
-Forget hacks. Forget "go viral." Real marketing is **iteration**: try → learn → adjust → repeat. **Speed of learning beats size of budget.**
-
-Most weeks look like this:
-
-Test → Tweak → Fail. Test → Tweak → Fail again. Test → Tweak → … Then?
-
-**You grow.**
-
-It's a game — and it's hard to win if you don't know the rules.
-
----
-
-## The Rules
-
-> **A path — from stranger to paying customer.**
-
-**The 5 stages:**
-
-### Stranger
-
-They don't know or trust you. They're scrolling TikTok, watching cat videos, dodging ads.
-
-**Your move:** **Earn attention.** Ship content that **stops the scroll** — curiosity, relevance, or a pattern break. Short‑form works well: Reels, Shorts, TikToks, snappy LinkedIn posts. Not pitching — **sparking interest.**
-
-### Audience
-
-They followed, subscribed, or liked. Aware but not sold.
-
-**Your move:** **Offer value.** Lead magnet, checklist, teardown thread, helpful post. "I’ve got more where that came from."
-
-### Community
-
-They **engage**. Comments, replies, tags. That's the shift from quiet audience to active advocates.
-
-**Your move:** **Build trust.** DMs, thoughtful replies, honest conversations. Be the one who actually cares.
-
-### Prospect
-
-They're considering buying — clicking links, reading reviews, checking pricing.
-
-**Your move:** **Present the offer at the right time.** Clear promise, outcome, and next step. No begging. No pushing. Right fit, right moment.
-
-### Client
-
-They bought. Game on.
-
-**Your move:** **Deliver.** Tight onboarding, clear milestones, measurable outcomes. Happy clients come back and bring friends.
-
----
-
-## Quick Recap
-
-* **Stranger?** Stop the scroll.
-* **Audience?** Offer value.
-* **Community?** Build trust.
-* **Prospect?** Present your offer.
-* **Client?** Deliver.
-
-> **Right person + Right time + Right offer = Next step.**
-
----
-
-## Why Funnels Fail
-
-### Pitching too early
-
-Like proposing on the first date. It feels off — because it is.
-
-### Not feeding the top
-
-No new people discovering you. Top dries up → fewer site visits → fewer offers seen → fewer sales. **Top feeds bottom.**
-
-#### Example
-
-Say you're running short‑form content on **TikTok** — that's your **top of funnel**. You link that to your **YouTube video** — that's **bottom of funnel**.
-
-Now let's say YouTube is bringing in the most revenue. So you double down — more videos, more offers.
-
-And for a while? It seems like it's working.
-
-But then… growth stalls.
-
-**Why?** Because your **top of funnel dried up**.
-
-No new people are discovering you on TikTok. Fewer click to YouTube. Fewer see your offer. Eventually, sales drop.
-
-In this case, **TikTok feeds the top** and **YouTube converts**.
-
-> **Stop feeding the top and the bottom starves.**
-
-It's like shutting off the water supply and wondering why the sink's dry.
-
----
-
-## **Next Step**
-
-In the [next post](/inews/blog/how-to-build-trust-with-content), I'm going to talk about **trust** and how to build it using 3 simple content types that work consistently.
-
-Catch you in the next one. ✌️
+本文根据 Daniel Adrian 的[英文原文](https://github.com/loyo-sun/inews/blob/2de57240e49fed4a5b921046833d5e3c4d1da8a2/src/content/blog/why-most-people-fail-at-marketing.md)编译，部分示例经过改写，沿用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可。

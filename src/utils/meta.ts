@@ -12,7 +12,7 @@ export function attachMeta<T extends { body?: string }>(post: T): WithMeta<T> {
     ...post,
     meta: {
       plainText,
-      readingTimeText: readingTime?.text ?? "",
+      readingTimeText: readingTime ? `约 ${Math.max(1, Math.ceil(readingTime.minutes))} 分钟读完` : "",
     },
   };
 }

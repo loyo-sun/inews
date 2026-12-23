@@ -8,16 +8,16 @@ import PagefindSearch from "astro-pagefind/components/Search";
 ---
 
 <BaseLayout
-    title="Search"
-    description="Search articles and projects from iNews."
+    title="搜索"
+    description="搜索 iNews 的文章和项目。"
 >
     <Container class="py-12">
-        <PageTitle title="Search" />
+        <PageTitle title="搜索" />
 
         <PagefindSearch
             id="search"
             className="pagefind-ui"
-            uiOptions={{ baseUrl: "/inews/", bundlePath: "/inews/pagefind/", showSubResults: true, autofocus: true }}
+            uiOptions={{ baseUrl: "/inews/", bundlePath: "/inews/pagefind/", showSubResults: true, autofocus: true, translations: {placeholder:"搜索文章和项目", clear_search:"清空", load_more:"加载更多", search_label:"搜索", filters_label:"筛选", zero_results:"没有找到与「[SEARCH_TERM]」相关的内容", many_results:"「[SEARCH_TERM]」共找到 [COUNT] 条结果", one_result:"「[SEARCH_TERM]」共找到 1 条结果", searching:"正在搜索「[SEARCH_TERM]」", clear_filters:"清除筛选", sort_label:"排序", alt_search:"尝试搜索「[DIFFERENT_TERM]」"} }}
         />
     </Container>
 </BaseLayout>

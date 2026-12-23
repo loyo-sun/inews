@@ -3,127 +3,41 @@ draft: false
 authors:
   - Daniel Adrian
 featured: none
-title: How to Manage a Client Project
-description: >-
-  Great work isn't enough if clients feel left in the dark. Silence breeds
-  doubt, and doubt kills trust. This post gives you a simple, repeatable system
-  to manage projects like a pro.
+title: 管理客户项目，周五发一封三段式邮件
+description: 用固定的周报、及时的风险提醒和阶段验收，减少客户反复追问进度的次数。
 pubDate: 2025-08-06T08:31:00.000Z
 license: cc-by-nc-sa-4-0
-series: marketing for beginners
-tags:
-  - client management
-  - project management
-  - client communication
+series: 营销入门
+tags: ["客户管理","项目管理","客户沟通"]
 image:
-  src: >-
-    https://res.cloudinary.com/dellp9a4z/image/upload/v1756661883/how-to-manage-a-client-project_z1q3gx.webp
-  alt: >-
-    A high-contrast, hand-drawn illustration on textured brown paper. A
-    silhouette of a person, the client, sits in a dark room under the word
-    'UNCERTAINTY'. A doorway opens, and a bright beam of light labeled 'WEEKLY
-    UPDATE' cuts through the darkness, cast by a figure standing in the doorway,
-    representing the marketer providing clarity.
+  src: https://res.cloudinary.com/dellp9a4z/image/upload/v1756661883/how-to-manage-a-client-project_z1q3gx.webp
+  alt: 项目里程碑和客户沟通的手绘插图。
 ogImage:
-  src: https://res.cloudinary.com/dellp9a4z/image/upload/v1756661883/how-to-manage-a-client-project_z1q3gx.webp 
+  src: https://res.cloudinary.com/dellp9a4z/image/upload/v1756661883/how-to-manage-a-client-project_z1q3gx.webp
 ---
 
-In the [**last post**](/inews/blog/how-to-onboard-a-new-client), we nailed the first week. The client is confident, you're aligned, and the momentum is high.
+项目推进顺利时，团队往往最容易忘记汇报。可客户看不到你每天的工作，他还要向同事解释进度。等他主动问「最近怎么样了」，说明你已经错过了一次让他安心的机会。
 
-How do you keep it that way?
+## 每周五回答三个问题
 
-Most freelancers and agencies are great at their craft but terrible at project management. The work gets done, but the client is left in the dark, chasing updates. This creates anxiety, and anxious clients are unhappy clients.
+在日历上留出固定时间，给每位客户发一封简短邮件。下面是一份网站项目的示例。
 
-The secret to world-class project management isn't fancy software. It's a simple, repeatable communication rhythm.
+**这周完成了什么？** 产品页原型已通过评审，手机端现在也可以直接提交询价。
 
-> **Make your client feel like your only client, and they'll never leave.**
+**下周准备做什么？** 周二接入邮件通知，周四请销售团队试填三份询价单。
 
----
+**需要你协助什么？** 请在周一中午前确认收件邮箱，否则周二的测试需要顺延。
 
-## The Silent Treatment Kills Deals
+## 风险出现就说
 
-Here's where most projects go wrong:
+周报适合汇总进展。遇到可能改变预算、范围或交付时间的情况，要尽快联系客户。说清影响，再给出可选方案和你的建议。
 
-You finish the kickoff call, you're excited, and you dive into the work. You go quiet for a week to "focus."
+例如产品照片晚到两天，可以先用占位图完成排版，也可以把评审顺延。告诉客户各自的代价，以及最晚什么时候要做决定。
 
-To you, silence means progress.
+## 按阶段确认成果
 
-To the client, silence means uncertainty. Their mind starts to race:
-
-* *"Are they actually working on it?"*
-* *"Did I explain the goal clearly enough?"*
-* *"I wonder if we're still on track for the deadline."*
-
-This uncertainty erodes the trust you just built. Your job isn't just to do the work. It's to **narrate the work**.
+每到一个里程碑，就让客户看一遍可以使用的成果，记录他确认了什么。这样临近交付时，双方只需要处理最后一段工作，前面已经确认的决定也有据可查。
 
 ---
 
-## The Effortless Project Management System
-
-Forget complex Gantt charts and daily stand-ups. All you need are three simple habits to keep any project running smoothly.
-
-### 1. The Weekly Rhythm: The "3-Point Friday" Email
-
-This is the cornerstone of great client management. It's a non-negotiable, end-of-week email that takes 10 minutes to write and saves you hours of headaches.
-
-Every Friday, without fail, send an email with this exact structure:
-
-**Subject: Weekly Update: \[Project Name]**
-
-1. **What We Accomplished This Week:** A few bullet points summarizing the progress. Focus on outcomes, not just tasks.
-   * *Bad:* "Finished the homepage mockups."
-   * *Good:* "Completed the homepage design, which now includes the new lead capture form we discussed."
-2. **What We're Focusing On Next Week:** Lay out the immediate next steps. This shows you have a plan and are looking ahead.
-   * "Next week, my focus is on building out the two key interior pages: 'Services' and 'Case Studies'."
-3. **Roadblocks / What I Need From You:** This is where you put the ball in their court. It keeps the project moving and holds them accountable.
-   * "No roadblocks at the moment. To stay on track, please provide the final text for the 'About Us' page by Tuesday."
-
-This one email prevents 99% of client anxiety. It shows you're in control, you're making progress, and you know what's next.
-
-> **Your move:** Set a recurring calendar reminder for every Friday at 2 PM: "Send 3-Point Friday Updates." Do not skip it. Ever.
-
-### 2. The "No Surprises" Rule
-
-Things go wrong. You'll miss a deadline. A design won't work. A strategy will fail.
-
-The amateur hides the problem, hoping to fix it before the client notices. The pro communicates the problem the moment it arises.
-
-> **Bad news delivered early is a partnership. Bad news delivered late is a failure.**
-
-When you spot a problem, use this simple script:
-
-* **State the issue:** "Quick heads-up, we've hit a small snag with the third-party plugin for the contact form."
-* **Explain the impact:** "This means the original launch date of Wednesday might be pushed to Friday."
-* **Present the solution:** "I'm already speaking with their support team and have a backup option ready. I'll have a firm update for you by end of day tomorrow. No need to worry, we're on it."
-
-You're not presenting a problem. You're presenting a solution in progress. This builds massive trust.
-
-### 3. The Milestone Mindset
-
-Don't just report on tasks — celebrate milestones. When you complete a major phase of the project, mark the occasion.
-
-Send a specific email that says:
-
-"Great news! We've just completed Phase 1: The Brand Discovery. We now have a crystal-clear roadmap for the entire visual identity. I've attached the final summary here.
-
-This is a huge step forward. Next up is Phase 2: Initial Design Concepts, which we'll kick off on Monday."
-
-This reframes the project from an endless to-do list into a series of victories. It reminds the client of the "Path" you promised them and reinforces the value you're delivering.
-
----
-
-## You've Delivered. Now What?
-
-By following this system, you've not only done great work, but you've also created an amazing client experience. You were a true partner, not just a hired hand.
-
-The project is complete. The final result is delivered. The client is thrilled.
-
-This is the most valuable moment in the entire process. It's your opportunity to turn one successful project into a stream of future business.
-
-You've earned their trust. Now it's time to leverage it.
-
-### **Final Step of the Series**
-
-In the [**final post of this arc**](/inews/blog/how-to-get-testimonials-and-referrals), I'll share the exact scripts and process for getting powerful testimonials and generating warm referrals — the right way.
-
-Catch you in the last one. ✌️
+本文根据 Daniel Adrian 的[英文原文](https://github.com/loyo-sun/inews/blob/2de57240e49fed4a5b921046833d5e3c4d1da8a2/src/content/blog/how-to-manage-a-client-project.md)编译，部分示例经过改写，沿用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可。

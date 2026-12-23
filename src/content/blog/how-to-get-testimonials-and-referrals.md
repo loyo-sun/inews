@@ -3,139 +3,44 @@ draft: false
 authors:
   - Daniel Adrian
 featured: none
-title: How to Get Testimonials and Referrals
-description: >-
-  Most people think the client journey ends with a happy delivery. Wrong. That's
-  the moment to turn results into proof — stories that attract your next client.
-  This post shows you how to ask for testimonials that actually sell.
+title: 项目交付后，怎样获得客户评价和转介绍？
+description: 用具体问题帮客户回顾合作前后的变化，再给他一段可以直接转发的介绍。
 pubDate: 2025-08-07T08:41:00.000Z
 license: cc-by-nc-sa-4-0
-series: marketing for beginners
-tags:
-  - client management
-  - sales and conversion
-  - social proof
+series: 营销入门
+tags: ["客户管理","销售转化","客户口碑"]
 image:
-  src: >-
-    https://res.cloudinary.com/dellp9a4z/image/upload/v1756655991/testimonials_zufmeq.webp
-  alt: >-
-    A hand-drawn charcoal sketch on brown paper. A happy, glowing cartoon
-    character labeled 'CLIENT' is giving a shining seed labeled 'TESTIMONIAL' to
-    another character. This second character is smiling as they kneel in a
-    garden, planting a seedling. In the background, several small plants with
-    smiling faces are sprouting from the ground, labeled 'NEW CLIENTS'.
+  src: https://res.cloudinary.com/dellp9a4z/image/upload/v1756655991/testimonials_zufmeq.webp
+  alt: 客户评价与转介绍的手绘插图。
 ogImage:
-  src: https://res.cloudinary.com/dellp9a4z/image/upload/v1756655991/testimonials_zufmeq.webp 
+  src: https://res.cloudinary.com/dellp9a4z/image/upload/v1756655991/testimonials_zufmeq.webp
 ---
 
-In the [**last post**](/inews/blog/how-to-manage-a-client-project), we delivered a fantastic client experience. The project is a success, and they're happy.
+直接问「能帮我写几句好评吗」，客户即使愿意，也常常只写出一句「服务很好」。潜在客户更想知道的是，这次合作解决了什么问题，自己是否也能从中受益。
 
-Most people stop here. They send the final invoice and say goodbye.
+## 趁客户看到成果时问
 
-This is like running a marathon and stopping one foot before the finish line. The entire journey — from Stranger to Client — was leading to this exact moment.
+当客户发来第一条好消息，先祝贺他，再问能否用几个问题记录这段经历。
 
-A happy client is not the end of the process. They are the beginning of your greatest marketing asset: **proof**.
+1. 合作前，最困扰你的问题是什么？
+2. 决定合作时，你最大的顾虑是什么？
+3. 项目完成后，具体发生了哪些变化？
+4. 如果同行也遇到这个问题，你会给他什么建议？
 
-Your job now is to turn their success into a story that attracts your *next* client.
+如果客户提到了数字，补问比较的时间范围。整理成短文后，请他核对原意，确认哪些内容和署名可以公开。
 
----
+## 回访时给出具体场景
 
-## Stop "Asking for a Favor"
+过一段时间再问问使用情况。先处理遗留问题，等客户确认效果后，再提转介绍。
 
-The biggest mistake people make is treating testimonials and referrals like they're asking for a favor.
+「你认识需要建网站的人吗？」范围太广。换成「如果你身边有人正准备参加展会，产品资料却还散在十几份文件里，方便把我的介绍转给他吗？」对方更容易想起具体的人。
 
-* "Hey, would you mind writing me a testimonial?"
-* "Do you know anyone else who might need my help?"
+## 准备一段能直接转发的话
 
-This approach is weak. It puts the work on the client and makes you feel needy.
+用两三句话写清你帮谁、解决什么问题、如何联系，再附一个相关案例。让客户自己决定是否转发，也让收到介绍的人有机会先看看你的工作。
 
-Let's reframe this.
-
-> **You are not asking for a favor. You are guiding them to tell their success story in a way that helps people just like them.**
-
----
-
-## Part 1: How to Get a Testimonial That Actually Sells
-
-A generic testimonial like, "She was great to work with!" is nice, but it doesn't sell. It's forgettable.
-
-A powerful testimonial is a story. It has a before, an after, and addresses a specific doubt. You don't get that by asking an open-ended question. You get it by asking the *right* questions at the *right* time.
-
-### **The Timing: The "Peak Excitement" Window**
-
-The best time to ask is right after a major win or at the very end of the project when their positive feelings are at their peak.
-
-Don't wait a month. Ask when they say something like:
-
-* *"Wow, the new website looks amazing!"*
-* *"We just got our first lead from the new campaign!"*
-* *"This is exactly what I was hoping for."*
-
-### **The Method: The "Guided Story" Script**
-
-When you hear that praise, that's your cue. Here's what you send:
-
-"That's so great to hear! I'm thrilled you're happy with the result.
-
-To help me explain the value of this process to future clients, would you be open to answering a few quick questions about your experience? No need to write a formal paragraph, just your honest answers are perfect."
-
-Then, you ask these five questions:
-
-1. **What was the single biggest challenge you were facing before we worked together?** (This sets up the "before" picture.)
-2. **What were you most skeptical or hesitant about before we started?** (This is pure gold. Their answer will directly address the biggest objection your *next* prospect has.)
-3. **What specific result or transformation have you seen since we completed the project?** (This is the "after." Push for numbers if possible, e.g., "leads increased by 50%.")
-4. **What was your favorite part of the process?** (This highlights your unique value and client experience.)
-5. **Who is this perfect for?** (This gets them to describe your ideal client in their own words.)
-
-Finally, you make it effortless for them. Once they reply, you say: "This is amazing, thank you. To make it super easy, I've woven your answers into a testimonial below. Does this look good to you?"
-
-You've done all the work. All they have to do is say yes.
+一次满意的交付，由此可能成为另一个人认识你的起点。
 
 ---
 
-## Part 2: How to Generate Referrals Without Asking
-
-Begging for leads is awkward. The best referrals come naturally. Your job is to plant the seed and make it incredibly easy for them to introduce you.
-
-### **The Timing: The "Check-In"**
-
-Wait 30-60 days after the project ends. Let them live with the results. Then, send a simple check-in email.
-
-"Hey \[Client Name], I was just thinking about your project and wanted to check in. How have things been since we launched the new system?"
-
-### **The Method: The "Specific Trigger" Ask**
-
-Once they reply (and hopefully share more good news), you make your move. Don't be vague. Be specific.
-
-* **Vague (Bad):** "Do you know anyone else I could help?"
-* **Specific (Good):** "So glad to hear it's still working well! On that note, I have the capacity to take on two more clients this quarter and I'm looking specifically for \[describe their industry or problem]. Do you happen to know any other \[CEOs/founders/etc.] in the \[their industry] space who have mentioned being frustrated with \[the problem you solve]?"
-
-This specific trigger makes it easier for their brain to find a match.
-
-### **The Final Step: The "Referral Packet"**
-
-Make it brain-dead simple for them to refer you. End your email with this:
-
-"No pressure at all, but if anyone does come to mind, here's a simple blurb you can forward them to make an easy introduction. Thanks again for being such a great partner!"
-
-> **The Blurb:**
->
-> "Hey \[Friend's Name],
->
-> Hope you're well. I'm connecting you with \[Your Name]. He's the one who helped us \[the specific result, e.g., 'overhaul our marketing and double our online leads']. He mentioned he's taking on a few new clients and I thought of you.
->
-> I'll let you two take it from here!"
-
----
-
-## You've Closed the Loop
-
-This is the final step of the journey.
-
-Stranger → Audience → Community → Prospect → Client → **Advocate.**
-
-This is how you build a marketing engine. A great client experience leads to powerful testimonials. Those testimonials build trust and convert new prospects. A great experience also leads to warm referrals, which feed the top of your funnel with the best possible leads.
-
-This is the flywheel. This is how you stop chasing and start attracting. This is how you win.
-
-Thanks for following along with this series. Now go get it. ✌️
+本文根据 Daniel Adrian 的[英文原文](https://github.com/loyo-sun/inews/blob/2de57240e49fed4a5b921046833d5e3c4d1da8a2/src/content/blog/how-to-get-testimonials-and-referrals.md)编译，部分示例经过改写，沿用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可。

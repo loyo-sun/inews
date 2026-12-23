@@ -3,109 +3,44 @@ draft: false
 authors:
   - Daniel Adrian
 featured: '2'
-title: How to Find Your Audience
-description: >-
-  This post shows you how to use the "watering hole" method to spot where your
-  audience gathers, listen to what they're really struggling with, and join the
-  conversation without sounding s*ammy.
+title: 怎样找到真正需要你的人？
+description: 从社群、评论区和竞品评价里，听懂客户怎样描述自己的难题。
 pubDate: 2025-08-03T08:07:00.000Z
 license: cc-by-nc-sa-4-0
-series: marketing for beginners
-tags:
-  - marketing strategy
-  - audience research
+series: 营销入门
+tags: ["营销策略","受众调研"]
 image:
-  src: >-
-    https://res.cloudinary.com/dellp9a4z/image/upload/v1756653589/how-to-find-your-audience_va3ay6.webp
-  alt: >-
-    A hand-drawn charcoal sketch on textured brown paper. The illustration shows
-    a friendly cartoon character dressed as an explorer, crouching and examining
-    a trail of footprints with a large magnifying glass. The footprints lead to
-    a happy group of characters gathered around a campfire, which is labeled
-    'Your Audience'.
+  src: https://res.cloudinary.com/dellp9a4z/image/upload/v1756653589/how-to-find-your-audience_va3ay6.webp
+  alt: 寻找目标受众的手绘插图。
 ogImage:
   src: https://res.cloudinary.com/dellp9a4z/image/upload/v1756653589/how-to-find-your-audience_va3ay6.webp
 ---
 
-In the [**last post**](/inews/blog/how-to-build-trust-with-content), we covered the three types of content you need to create. But brilliant content is useless if no one sees it.
+「中小企业主」是个范围很大的群体。有人缺客户，有人订单排满了却交不出货。要写出让他们愿意停下来看的一句话，先回答两个问题。
 
-So, where do your ideal clients hide online? And how do you join the conversation without being weird or s\*ammy?
+- 他们眼下最想解决什么？
+- 他们会去哪里讨论这件事？
 
-Let's break it down.
+## 去客户常去的地方
 
----
+### 行业社群和论坛
 
-## Stop Guessing, Start Listening
+先花一周时间阅读讨论。留意哪些问题隔几天就会出现一次，人们用哪些词描述困难，哪些建议最受欢迎。等你能给出有用的回答时，直接把方法写出来，暂时放下推广链接。
 
-Forget "ideal client avatars" that ask for their favorite ice cream flavor. That's busywork.
+### 专业作者的评论区
 
-We need answers to two simple questions:
+一篇教程教大家怎样建站，底下却有好几个人追问「怎么知道是哪篇文章带来了询盘？」这就是一个值得单独展开的选题。先在评论区回答，再根据追问补充细节。
 
-1. **What are their *real* problems?**
-2. **Where do they go online to talk about them?**
+### 同类产品的评价
 
-Get this right, and you'll never run out of content ideas or wonder where to post.
+好评告诉你客户看重什么，差评能帮你发现他们仍在忍受什么。尤其值得读的是那些既肯定产品，又指出使用障碍的评价。
 
-> **The goal isn't to be everywhere. It's to be in the *right places*, consistently.**
+## 把原话整理成选题
 
----
+建一张表，分三栏记录客户原话、使用场景和试过的方法。比如「每周五要花半天拼报表」，比「需要提高效率」更适合作为文章开头。
 
-## The "Watering Hole" Method
-
-Think of your audience like wildlife. They have predictable habits and gather at specific "watering holes" online. Your job is to find those spots, listen to their conversations, and then join in.
-
-Here's where to look:
-
-### 1. Online Communities & Forums
-
-This is your #1 starting point. People here are actively asking questions and sharing frustrations. This is raw, unfiltered market research.
-
-* **Reddit:** Find your niche's subreddit (e.g., r/freelance, r/smallbusiness, r/copywriting). Don't just look at the posts. **Study the comments**. That's where the gold is. What questions get asked over and over? What solutions do people complain about?
-* **Facebook Groups:** Search for groups dedicated to your industry or the problems you solve. Look for active communities where people are having real conversations, not just dropping links.
-* **Niche Forums:** Every industry has them. For designers, it might be Dribbble or Behance. For developers, Stack Overflow or Indie Hackers. Find where the pros in your field hang out.
-
-> **Your move:** Don't just jump in and start pitching. **Listen first.** For a week, just read. Absorb the language, the common problems, the inside jokes. Then, start answering questions helpfully. No links, no sales pitch. Just pure value. Become a familiar, trusted name.
-
-### 2. The Comment Sections of Influencers
-
-Find 5-10 established creators who already serve your target audience. Your future clients are already in their orbit.
-
-* **YouTube:** Look at the comments on their most popular videos. What are people confused about? What follow-up questions do they have? That’s your next piece of "Know" content.
-* **LinkedIn/X (formerly Twitter):** Who is commenting on their posts? Look at the profiles of the people engaging. What are their job titles? What do they talk about on their own profiles?
-* **Instagram:** Read the comments and DMs to see who is asking for advice. This tells you what problems the influencer's content didn't fully solve.
-
-> **Your move:** Engage with the comments. If someone asks a question and you have a good answer, provide it right there. You're not stealing their audience, but participating in the conversation they started and demonstrating your expertise.
-
-### 3. Competitor Mentions & Reviews
-
-Who are your direct competitors? More importantly, who do your *customers* think are your competitors?
-
-* **"Vs." Searches:** Go to Google and type "\[Your Competitor] vs." and see what auto-completes. People are actively comparing solutions. This tells you what features or outcomes matter most to them.
-* **Review Sites:** Look up competitors on sites like G2, Capterra, or even Yelp. What do the **3-star reviews** say? 5-star reviews praise what's working. 1-star reviews are often just angry rants. But 3-star reviews are where people give honest, balanced feedback about what's missing.
-* **Social Media Search:** Search for your competitor's name on X or LinkedIn. See what people are saying. Are they complaining about customer service? Wishing for a specific feature? That's an opportunity.
-
-> **Your move:** You're not looking to bad-mouth competitors. You're looking for gaps. If everyone complains that "Competitor X is great but their onboarding is a nightmare," you know to lead with how amazing and simple your onboarding process is.
+挑出出现次数最多的一个问题，写一篇短文发回原来的社群，看看读者还会追问什么。
 
 ---
 
-## **Putting It All Together**
-
-You don't need to be in all these places at once. Pick **one** watering hole to start.
-
-1. **Listen:** Spend a week just reading and taking notes.
-2. **Engage:** Spend the next week answering questions and being genuinely helpful.
-3. **Create:** Use what you've learned to create "Know" content that addresses the exact problems you've seen.
-
-When you share that content in the community, it's not spam. It's the solution they were already looking for.
-
-> **Stop shouting into the void. Go where the conversation is already happening.**
-
----
-
-## **Next Step**
-
-So now you know what to create and where to find your people. But how do you get them to take the next step? How do you move them from **Community** to **Prospect** without feeling like a pushy salesperson?
-
-In the [**next post**](/inews/blog/how-to-make-an-offer-that-sells), I'll break down how to craft a simple, compelling offer that makes people *want* to buy.
-
-Catch you then. ✌️
+本文根据 Daniel Adrian 的[英文原文](https://github.com/loyo-sun/inews/blob/2de57240e49fed4a5b921046833d5e3c4d1da8a2/src/content/blog/how-to-find-your-audience.md)编译，部分示例经过改写，沿用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可。

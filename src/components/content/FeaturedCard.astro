@@ -81,7 +81,7 @@ const { title, description, image } = data;
     <span
         class="absolute top-0 left-0 z-50 m-2 inline-block rounded-md bg-black/70 px-3 py-1.5 text-xs font-medium text-white capitalize sm:text-sm md:m-2.5"
     >
-        {collection}
+        {collection === "blog" ? "文章" : "项目"}
     </span>
 
     <div class={textBox({ size })}>

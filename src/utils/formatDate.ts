@@ -1,5 +1,5 @@
 const defaultOptions: Intl.DateTimeFormatOptions = {
-  weekday: "short",
+  timeZone: "Asia/Shanghai",
   year: "numeric",
   month: "long",
   day: "numeric",
@@ -8,7 +8,7 @@ const defaultOptions: Intl.DateTimeFormatOptions = {
 export function formatDate(
   date: Date,
   options: Intl.DateTimeFormatOptions = defaultOptions,
-  locale = "en-US",
+  locale = "zh-CN",
 ): string {
   return date.toLocaleDateString(locale, options);
 }

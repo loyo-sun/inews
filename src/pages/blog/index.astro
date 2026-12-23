@@ -9,7 +9,7 @@ const posts = (await getCollection("blog", ({ data }) => !data.draft))
 ---
 
 <ListLayout
-    title="Blog"
-    description="A collection of my articles."
+    title="文章"
+    description="浏览 iNews 的全部文章。"
     entries={posts}
 />

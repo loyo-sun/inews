@@ -1,107 +1,43 @@
 ---
 draft: false
-featured: none
 authors:
   - Daniel Adrian
-title: How to Build Trust with Content
-description: >-
-  If your content isn't getting sales, you're likely missing the right mix of
-  Know, Like, Trust content. Here's what each one does — and how to use them
-  together to drive sales.
+featured: none
+title: 怎样用内容赢得客户信任？
+description: 让读者认识你、认同你的做法，再看到你能兑现承诺的证据。
 pubDate: 2025-08-02T07:46:00.000Z
 license: cc-by-nc-sa-4-0
-series: marketing for beginners
-tags:
-  - content marketing
-  - client journey
-  - trust building
+series: 营销入门
+tags: ["内容营销","客户旅程","信任"]
 image:
-  src: >-
-    https://res.cloudinary.com/dellp9a4z/image/upload/v1756654990/how_to_build_trust_o6lmlk.webp
-  alt: >-
-    A hand-drawn charcoal sketch on textured brown paper. A simple, calm
-    cartoon-style person is sitting on a sturdy, three-legged wooden stool. The
-    illustration represents stability, as each of the three legs is clearly
-    labeled with a foundational element: 'Know', 'Like', and 'Trust'.
+  src: https://res.cloudinary.com/dellp9a4z/image/upload/v1756654990/how_to_build_trust_o6lmlk.webp
+  alt: 三脚凳的三条腿分别代表认识、好感和信任。
 ogImage:
-  src: https://res.cloudinary.com/dellp9a4z/image/upload/v1756654990/how_to_build_trust_o6lmlk.webp 
+  src: https://res.cloudinary.com/dellp9a4z/image/upload/v1756654990/how_to_build_trust_o6lmlk.webp
 ---
 
-In the [last post](/inews/blog/why-most-people-fail-at-marketing), we mapped the path from stranger → client. But there's a missing gear:
+有些文章收藏量很高，却很少带来咨询。读者可能觉得教程有用，但他还不知道你会怎样处理他的项目。检查一下最近发布的内容，看看下面三类各占多少。
 
-> **None of it works without trust.**
+## 让陌生人认识你
 
-So, how do you build it? Simple:
+从读者会主动搜索的问题写起。标题越具体，越容易让合适的人认出自己的处境。
 
-> **Create three types of content — each with a job.**
+例如，做网站设计的人可以写「产品页有访问却没有询盘，先检查这三个地方」。让读者读完就能动手检查，哪怕他还没听过你的名字。
 
----
+## 让读者了解你的判断
 
-## The "KNOW"
+同一个问题，专业人士往往有不同解法。讲一次你做过的取舍，解释当时掌握了哪些信息，为什么放弃另一种方案。
 
-**For:** Stranger + Audience stages.
+比如客户想重做整个网站，你却建议先改询价表单。写清你观察到的现象，读者就能判断是否认同你的工作方式。
 
-People aren't looking for you. They're looking for answers. Your job is to **be the answer**.
+## 拿出值得信任的证据
 
-**Know content does:** Demonstrates expertise by being useful. Solves a small, specific problem with no strings attached.
+展示一个经过授权的案例，交代起点、采取的行动和结果。能给出前后对比时，也写清统计周期和条件，让读者知道哪些经验适合自己。
 
-**What it looks like:**
+## 别让每篇文章都承担同一个任务
 
-* **A simple explanation:** A financial advisor writes a blog post breaking down the complex tax implications (e.g., how quarterly taxes work for freelancers) with simple examples.
-* **A step-by-step tutorial:** A coffee company posts a video showing the exact process for brewing the perfect pour-over coffee at home.
-* **A helpful template:** A web designer offers a free checklist that walks a business owner through the essential elements of a high-converting website, ensuring their new site is built to sell from day one.
-
-> **Job of "Know":** Make a stranger think, "Huh. That’s exactly what I was looking for."
+围绕一个主题安排三篇内容。一篇解决常见问题，一篇讲选择过程，一篇展示实际效果。用链接把它们串起来，让初次接触和准备采购的人都能找到下一步。
 
 ---
 
-## The "LIKE"
-
-**For:** Audience + Community stages.
-
-Facts build awareness. **Stories and values build connection.** Pull back the curtain so people see how you think.
-
-**What it looks like:**
-
-* **Show the process:** A sustainable fashion brand posts a video showing how their artisans hand-dye fabrics using natural ingredients, from sourcing the plants to the final product.
-* **Share your origin story:** The founder of a meal delivery service shares the personal story of their struggle with healthy eating as a busy parent, which inspired them to start the company.
-* **Talk about your values:** The CEO of an outdoor gear company publicly writes about their commitment to environmental conservation and why they donate 1% of sales to the cause.
-
-> **Job of "Like":** Make your audience think, "I get this person. I like how they think."
-
----
-
-### The "TRUST"
-
-**For:** Prospect + Client stages.
-
-Prospects are asking: *"Can you actually deliver?"* Your job is to close the gap between promise and proof.
-
-**What it looks like:**
-
-* **Case Studies:** A marketing agency details how they helped a local bakery increase online orders, outlining the problem, their strategy, and the measurable result.
-* **Targeted Testimonials:** Use proof to answer objections. If a prospect fears: *"Is this just going to be generic advice? Will they understand my specific industry?"*, a testimonial like this is perfect: *"I was hesitant because I'm in a niche industry "custom dog prosthetics" and I assumed most coaches wouldn't get it. But on our first call, John had already researched my market and came with specific ideas for reaching veterinarians, not just pet owners. He didn't give me a generic 'post on social media' plan, he gave me a direct outreach script that landed me three new vet partnerships in the first month. He gets the details that matter."*
-* **Your Process:** A dedicated page outlining your exact method — from "Phase 1: Discovery" to "Phase 3: Launch" — with clear timelines and deliverables.
-* **Risk Reducers:** Offering a "freemium" plan can be more effective than a 14-day trial. A trial creates pressure, and users often cancel when time runs out. A free plan lets them learn at their own pace. Once they rely on the platform and are ready to scale, paying for an upgrade becomes a natural next step.
-
-> **Job of "Trust":** Make a prospect think, "I can count on this person to get the job done."
-
----
-
-## **Avoid the One‑Note Trap**
-
-Here's the trap: most creators only make one type of content.
-
-* **All "Know"?** You become a library. Helpful, but forgettable.
-* **All "Like"?** People like you — but don't know what you sell.
-* **All "Trust"?** You become a walking billboard and people tune out.
-
-It's the **balance** that creates momentum. **Know** gets attention. **Like** keeps it. **Trust** wins clients.
-
-### Next **Step**
-
-So now you know *what* to create. The next question is, where do you find the people who need to see it?
-
-In the [**next one**](/inews/blog/how-to-find-your-audience), I'll break down exactly how to find where your ideal clients are hiding online — and how to join the conversation without sounding like a s\*ammer.
-
-Catch you then. ✌️
+本文根据 Daniel Adrian 的[英文原文](https://github.com/loyo-sun/inews/blob/2de57240e49fed4a5b921046833d5e3c4d1da8a2/src/content/blog/how-to-build-trust-with-content.md)编译，部分示例经过改写，沿用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可。

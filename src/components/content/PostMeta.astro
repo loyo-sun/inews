@@ -60,10 +60,10 @@ const repoUrl = "repoUrl" in data ? data.repoUrl : undefined;
                 updatedDate ? (
                     <Tooltip
                         id={`pubdate-${collection}-${entry.id}`}
-                        label={`Published: ${formatDate(pubDate)}`}
+                        label={`发布于 ${formatDate(pubDate)}`}
                     >
                         <span class="cursor-help border-b border-dashed border-current">
-                            Updated: <FormattedDate date={updatedDate} />
+                            更新于 <FormattedDate date={updatedDate} />
                         </span>
                     </Tooltip>
                 ) : (
@@ -94,13 +94,13 @@ const repoUrl = "repoUrl" in data ? data.repoUrl : undefined;
                 {demoUrl && (
                     <Button href={demoUrl} class="gap-2">
                         <Icon name="lucide:eye" class="size-5" />
-                        Live Demo
+                        在线演示
                     </Button>
                 )}
                 {repoUrl && (
                     <Button intent={"secondary"} href={repoUrl} class="gap-2">
                         <Icon name="lucide:github" class="size-5" />
-                        View Source
+                        查看源码
                     </Button>
                 )}
             </div>

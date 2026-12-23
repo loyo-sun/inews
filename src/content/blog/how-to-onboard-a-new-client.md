@@ -3,114 +3,46 @@ draft: false
 authors:
   - Daniel Adrian
 featured: none
-title: How to Onboard a New Client
-description: >-
-  The most dangerous moment in any client relationship is right after they pay —
-  when buyer's remorse sets in. A strong onboarding process kills that doubt
-  fast. This post gives you a simple 3-step system to reassure new clients,
-  build momentum, and turn nervous buyers into confident long-term partners.
+title: 新客户签约后，第一周怎么安排？
+description: 从收款确认到项目启动会，让客户知道接下来会发生什么、什么时候需要他参与。
 pubDate: 2025-08-05T08:24:00.000Z
 license: cc-by-nc-sa-4-0
-series: marketing for beginners
-tags:
-  - client management
-  - onboarding
-  - client experience
+series: 营销入门
+tags: ["客户管理","项目启动","客户体验"]
 image:
-  src: >-
-    https://res.cloudinary.com/dellp9a4z/image/upload/v1756653607/onboarding_o6iipk.webp
-  alt: >-
-    A hand-drawn charcoal sketch on brown paper, set at night. A friendly ground
-    crew character with a headset smiles and uses two flashlights to guide a
-    nervous-looking cartoon airplane, labeled 'NEW CLIENT', for a landing. The
-    light from the flashlights illuminates the runway, revealing the words
-    'ONBOARDING PROCESS' and showing a clear, safe path.
+  src: https://res.cloudinary.com/dellp9a4z/image/upload/v1756653607/onboarding_o6iipk.webp
+  alt: 迎接新客户的流程插图。
 ogImage:
-  src: https://res.cloudinary.com/dellp9a4z/image/upload/v1756653607/onboarding_o6iipk.webp 
+  src: https://res.cloudinary.com/dellp9a4z/image/upload/v1756653607/onboarding_o6iipk.webp
 ---
 
-In the [**last post**](/inews/blog/how-to-make-an-offer-that-sells), your offer was accepted. The client said yes.
+付款之后，如果一连几天没有消息，客户很容易开始担心。即使你已经在后台做了不少准备，对方能看到的仍然是一个空收件箱。
 
-This is the most dangerous moment in the entire client relationship.
+## 前五分钟，确认收到
 
-Right after they pay, a clock starts ticking. It's the countdown to **buyer's remorse**. They've just made an investment, and a voice in their head is asking, *"Did I make the right choice?"*
+准备一封简短的确认邮件，写清已经收到什么，以及下一次联系的时间。
 
-Your job is to answer that question with a resounding **"YES."**
+> 款项和合同都收到了，谢谢！明天下午前我会发来项目日程和资料清单。今天你不用另外准备材料。
 
-A world-class onboarding process isn't about paperwork. It's about killing doubt and building momentum from day one. It's how you turn a nervous new client into a confident partner for life.
+如果有同事负责后续工作，在邮件里介绍他，免得客户收到陌生地址的来信时感到困惑。
 
----
+## 第一天，发一份合作指南
 
-## The Goal of Onboarding
+把分散在聊天记录里的约定集中到一页，便于双方随时查阅。
 
-Forget fancy welcome gifts. A great onboarding process delivers two things:
+- 项目目标、交付物和关键日期。
+- 双方负责人、日常沟通渠道和通常的回复时间。
+- 首批资料清单、提交位置和截止日期。
+- 启动会时间、参会人和需要提前决定的问题。
 
-1. **Certainty:** The client knows exactly what will happen, when it will happen, and what is expected of them.
-2. **Control:** They feel like an active participant in a well-run process, not a passenger on a chaotic ride.
+保留一份通用模板，每次按项目删改。客户只需要看到与自己有关的内容。
 
-When you provide certainty and control, you erase buyer's remorse.
+## 第一周，开好启动会
 
-Here is a simple, 3-step system to nail it every time.
+开场先复述目标，请客户指出理解有偏差的地方。接着确认谁能做最终决定、什么情况会影响工期，以及第一阶段怎样才算完成。
 
----
-
-## Step 1: The "Got It" Confirmation (The First 5 Minutes)
-
-The moment the contract is signed or the payment is made, your work begins. Do not wait.
-
-Your first communication should be immediate and do three things:
-
-* **Confirm Receipt:** "Got it. The payment came through successfully."
-* **Express Excitement:** "I’m thrilled to have you onboard. We're going to do great work together."
-* **Set the Next Expectation:** "Be on the lookout for a welcome email from me in the next hour with a link to schedule our kickoff call."
-
-This isn't an automated invoice. This is a personal, human touch that says, *"I'm on it."* It takes 30 seconds and instantly reassures them they made the right call.
-
-> **Your move:** Create an email template named "New Client: First 5 Minutes" so you can send this immediately, every single time.
+结束前逐项读出下一步、负责人和日期。会后发出一份简短纪要，双方就有了共同的进度参照。
 
 ---
 
-## Step 2: The Welcome Packet (The First 24 Hours)
-
-This is where you give them certainty. Before you ever have your first official meeting, you send a Welcome Packet (this can be a simple Google Doc, a Notion page, or a PDF).
-
-It's not a novel. It's a reference guide. It should include:
-
-* **The Goal (Re-stated):** Remind them of the "Promise" from your offer. "Our primary goal over the next 90 days is to get you 5 qualified leads per week."
-* **The Roadmap (The "Path"):** Lay out the project phases again, but this time with tentative dates. (e.g., Phase 1: Discovery - Aug 19-23).
-* **Communication Rules:** How and when will you communicate? Be specific. "We'll use this shared Slack channel for daily updates. I respond between 9 AM and 5 PM ET. For anything urgent, text me. We will have our weekly check-in calls every Friday at 10 AM via Google Meet."
-* **Homework:** What do you need from them *before* the kickoff call? This is crucial. It gives them a task and makes them an active participant immediately. (e.g., "Please fill out this 5-minute intake form," or "Please provide access to your Google Analytics account.")
-* **The Link to Book the Kickoff Call:** The final, clear call to action.
-
-> **Your move:** Don't create this from scratch every time. Build a master Welcome Packet template you can duplicate and customize in under 15 minutes for each new client.
-
----
-
-## Step 3: The Kickoff Call (The First Week)
-
-The kickoff call is not a "get to know you" chat. It has a specific agenda: **alignment and action.**
-
-Here's your script:
-
-1. **Reiterate the Goal:** Start the call by saying, "Just to make sure we are on the same page, our primary goal here is X. Does that still sound right?" This confirms alignment from the very start.
-2. **Walk Through the Roadmap:** Briefly review the project phases you sent in the Welcome Packet. This isn't about reading it to them. It's about asking, "Do you have any questions about this process before we dive in?"
-3. **Review Their "Homework":** Go over the intake form or the assets they provided. This shows you've done your prep and value their time.
-4. **Define a "Win" for Week One:** This is the most important part. End the call by defining a small, tangible first step. "My only goal for this first week is to complete the full audit of your marketing channels. By Friday, you will have a 1-page summary of our findings in your inbox. To do that, I just need access to your LinkedIn ads account."
-
-You end the call with a clear, immediate action item for *both* of you. They know what to provide, and they know exactly what to expect from you.
-
-> **Your move:** Start the call with a clear agenda and end it by defining the next immediate step. The client should leave the call feeling energized and clear, not overwhelmed.
-
----
-
-## **Next Step**
-
-Onboarding isn't just a checklist. It's the foundation for the entire project. You've now set the tone, established your expertise, and built a massive amount of trust.
-
-You've delivered on your first promise.
-
-But how do you maintain that momentum? How do you manage the project so well that your client not only stays but also starts telling their friends about you?
-
-In the [**next post**](/inews/blog/how-to-manage-a-client-project), I'll break down the simple communication and project management habits that keep clients happy and projects on track.
-
-Catch you then. ✌️
+本文根据 Daniel Adrian 的[英文原文](https://github.com/loyo-sun/inews/blob/2de57240e49fed4a5b921046833d5e3c4d1da8a2/src/content/blog/how-to-onboard-a-new-client.md)编译，部分示例经过改写，沿用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可。
