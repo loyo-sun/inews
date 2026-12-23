@@ -1,22 +1,18 @@
 ---
 import {stamp,type Update} from "../updates";
-interface Props {item:Update; detail?:boolean}
-const {item,detail=false}=Astro.props;
-const authorUrl="/inews/authors/"+item.authorId+"/";
+interface Props {item:Update}
+const {item}=Astro.props;
 ---
-<article class="relative flex gap-3 py-6 sm:gap-5">
-  <a class="relative z-10 grid size-11 shrink-0 place-items-center rounded-full bg-neutral-900 text-sm font-bold text-white ring-4 ring-white dark:bg-neutral-100 dark:text-black dark:ring-neutral-900" href={authorUrl} aria-label={item.author+" 的主页"}>{item.author.slice(0,2).toUpperCase()}</a>
-  <div class="min-w-0 flex-1 space-y-3">
-    <header class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-      <a href={authorUrl} class="relative z-10 font-semibold hover:underline">{item.author}</a>
-      <time datetime={item.publishedAt} class="text-xs tabular-nums text-neutral-600 dark:text-neutral-400">{stamp(item)}</time>
-    </header>
-    {detail ? <h1 data-pagefind-meta="title" class="text-xl leading-9 font-medium">{item.text}</h1> :
-      <a href={item.href} class="block text-base leading-7 after:absolute after:inset-0 hover:text-blue-700 dark:hover:text-blue-300">{item.text}</a>}
-    {item.note && <p class="border-l-2 border-blue-400 pl-3 text-sm leading-6 text-neutral-600 dark:text-neutral-300"><strong>短评 · </strong>{item.note}</p>}
-    <footer class="flex flex-wrap items-center gap-3 text-sm">
-      {item.sources.map(s=><a class="relative z-10 text-blue-700 hover:underline dark:text-blue-300" href={s.url} target="_blank" rel="noopener noreferrer">{s.name} ↗</a>)}
-      {!detail && <a href={item.href} class="relative z-10 ml-auto text-neutral-600 hover:underline dark:text-neutral-300">查看动态 →</a>}
-    </footer>
-  </div>
+<article>
+  <a href={item.href} target="_blank" rel="noopener noreferrer" class="group flex gap-3 py-6 sm:gap-5">
+    <span aria-hidden="true" class="relative grid size-11 shrink-0 place-items-center rounded-full bg-neutral-900 text-sm font-bold text-white ring-4 ring-white dark:bg-neutral-100 dark:text-black dark:ring-neutral-900">{Array.from(item.author).slice(0,2).join("").toUpperCase()}</span>
+    <div class="min-w-0 flex-1 space-y-3">
+      <header class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+        <strong class="font-semibold">{item.author}</strong>
+        <time datetime={item.publishedAt} class="text-xs tabular-nums text-neutral-600 dark:text-neutral-400">{stamp(item)}</time>
+      </header>
+      <p class="text-base leading-7 group-hover:text-blue-700 dark:group-hover:text-blue-300">{item.text}</p>
+      {item.note && <p class="border-l-2 border-blue-400 pl-3 text-sm leading-6 text-neutral-600 dark:text-neutral-300"><strong>iNews 短评 · </strong>{item.note}</p>}
+    </div>
+  </a>
 </article>

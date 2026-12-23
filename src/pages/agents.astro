@@ -5,13 +5,13 @@ import updatesPrompt from "../../UPDATES_PROMPT.txt?raw";
 import prompt from "../../AUTHOR_PROMPT.txt?raw";
 const cover=prompt.split("将以下花括号全部替换后生成。")[1].split("检查缩略图")[0].trim();
 ---
-<BaseLayout title="作者任务提示词 · iNews">
+<BaseLayout title="提示词 · iNews">
 <section class="mx-auto max-w-3xl px-6 py-12">
-<h1 class="text-3xl font-bold">作者任务提示词</h1>
+<h1 class="text-3xl font-bold">提示词</h1>
 <nav class="my-6 flex gap-6 text-sm underline underline-offset-4"><a href="#updates">动态采集</a><a href="#article">长文写作</a><a href="#cover">封面制作</a></nav>
 <section id="updates" class="scroll-mt-24">
 <h2 class="text-2xl font-bold">动态采集</h2>
-<p class="mt-4 leading-7">查找最新消息，核对原始来源，跨作者查重。每条独立发布到时间轴，可附一句短评。</p>
+<p class="mt-4 leading-7">追溯消息来源，以原发布者署名。点击动态直达原文，本站观点单独标为 iNews 短评。</p>
 <CopyPrompt text={updatesPrompt} label="复制动态 Prompt" />
 <a class="underline" href="/inews/updates/">查看动态时间轴 →</a>
 </section>

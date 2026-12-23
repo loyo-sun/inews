@@ -17,10 +17,54 @@ const hasPosts = updates.length > 0 || (await getCollection("blog", e => !e.data
     <Container class="py-12">
         <PageTitle title="搜索" />
 
+
         {hasPosts ? <PagefindSearch
             id="search"
             className="pagefind-ui"
-            uiOptions={{ baseUrl: "/inews/", bundlePath: "/inews/pagefind/", showSubResults: true, autofocus: true, translations: {placeholder:"搜索文章和动态", clear_search:"清空", load_more:"加载更多", search_label:"搜索", filters_label:"筛选", zero_results:"没有找到与「[SEARCH_TERM]」相关的内容", many_results:"「[SEARCH_TERM]」共找到 [COUNT] 条结果", one_result:"「[SEARCH_TERM]」共找到 1 条结果", searching:"正在搜索「[SEARCH_TERM]」", clear_filters:"清除筛选", sort_label:"排序", alt_search:"尝试搜索「[DIFFERENT_TERM]」"} }}
+            uiOptions={{ baseUrl: "/inews/", bundlePath: "/inews/pagefind/", showSubResults: true, autofocus: true, translations: {placeholder:"搜索文章和动态", clear_search:"清空", load_more:"加载更多", search_label:"搜索", filters_label:"筛选", zero_results:"没有找到与「[SEARCH_TERM]」相关的文章", many_results:"「[SEARCH_TERM]」共找到 [COUNT] 条结果", one_result:"「[SEARCH_TERM]」共找到 1 条结果", searching:"正在搜索「[SEARCH_TERM]」", clear_filters:"清除筛选", sort_label:"排序", alt_search:"尝试搜索「[DIFFERENT_TERM]」"} }}
         /> : <p class="mt-8">暂无可搜索的文章和动态。</p>}
+        <section hidden id="news-matches" class="my-6" aria-label="相关动态">
+            <h2 class="mb-2 font-bold">相关动态</h2>
+            <ul class="divide-y divide-neutral-200 dark:divide-neutral-700"></ul>
+        </section>
     </Container>
 </BaseLayout>
+
+<script>
+  const box=document.querySelector<HTMLElement>("#news-matches")!;
+  const list=box.querySelector("ul")!;
+  type Row={author:string;text:string;href:string};
+  let rows:Promise<Row[]>|undefined;
+  let revision=0;
+  async function match(query:string){
+    const current=++revision;
+    box.hidden=true;
+    const words=query.trim().toLowerCase().split(/\s+/);
+    if(!words[0]) return;
+    try{
+      rows ??= fetch("/inews/updates.json").then(r=>r.json());
+      const items=await rows;
+      if(current!==revision) return;
+      list.replaceChildren();
+      for(const u of items.filter(u=>words.every(w=>(u.author+" "+u.text).toLowerCase().includes(w))).slice(0,10)){
+        if(!u.href.startsWith("https://")) continue;
+        const li=document.createElement("li");
+        const a=document.createElement("a");
+        a.href=u.href;
+        a.target="_blank";
+        a.rel="noopener noreferrer";
+        a.className="block py-3 hover:underline";
+        a.textContent=u.author+" · "+u.text;
+        li.append(a);
+        list.append(li);
+      }
+      box.hidden=!list.childElementCount;
+    }catch{rows=undefined}
+  }
+  document.addEventListener("input",e=>{
+    if(e.target instanceof HTMLInputElement && e.target.closest("#search")) match(e.target.value);
+  });
+  document.addEventListener("click",e=>{
+    if(e.target instanceof Element && e.target.closest("#search button")) requestAnimationFrame(()=>match(document.querySelector<HTMLInputElement>("#search input")?.value??""));
+  });
+</script>

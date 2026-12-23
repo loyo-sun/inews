@@ -1,7 +1,5 @@
 import {z} from "astro/zod";
-import {profiles} from "./profiles";
 const schema=z.object({
-  authorId:z.string().refine(id=>Object.hasOwn(profiles,id),"请先建立作者档案"),
   publishedAt:z.string().datetime({offset:true}),
   text:z.string().trim().min(10).max(400),
   note:z.string().trim().max(150).optional(),
@@ -13,7 +11,7 @@ export const updates=Object.entries(import.meta.glob("./updates/*.json",{eager:t
   const id=path.split("/").pop()!.replace(/\.json$/,"");
   if(!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id)) throw Error("无效的动态文件名 "+id);
   const data=schema.parse(raw);
-  return {...data,id,author:profiles[data.authorId].name,href:"/inews/updates/"+id+"/"};
+  return {...data,id,author:data.sources[0].name,href:data.sources[0].url};
 }).filter(item=>!item.draft && Date.parse(item.publishedAt)<=Date.now())
 .sort((a,b)=>Date.parse(b.publishedAt)-Date.parse(a.publishedAt)||b.id.localeCompare(a.id));
 export type Update=typeof updates[number];
