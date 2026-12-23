@@ -47,10 +47,12 @@ const repoUrl = "repoUrl" in data ? data.repoUrl : undefined;
     </h1>
 
     <div class="flex flex-wrap gap-6 text-gray-700 dark:text-gray-300">
+        {(entry.collection==="blog" || authors.length>0) && (
         <div class="flex items-center gap-2">
             <Icon name="lucide:user-pen" class="size-5" />
             {entry.collection==="blog" ? <a class="underline underline-offset-4" href={"/inews/authors/"+entry.data.authorId+"/"}>{profiles[entry.data.authorId].name}</a> : <span>{authors.join(", ") || SITE_SETTINGS.owner}</span>}
         </div>
+        )}
         <div class="flex items-center gap-2">
             <Icon name="lucide:calendar" class="size-5" />
             {

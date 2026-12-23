@@ -1,7 +1,6 @@
 ---
 draft: false
-authors:
-  - Daniel Adrian
+authors: []
 featured: none
 title: Basic Blog 博客主题
 description: 了解 iNews 如何使用 Astro、Markdown 和 GitHub Pages 发布文章与项目。
