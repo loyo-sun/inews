@@ -1,0 +1,14 @@
+---
+import { header } from "../../site.config";
+---
+<footer class="mt-16 border-t border-neutral-200 dark:border-neutral-700">
+  <div class="mx-auto flex max-w-350 flex-wrap items-center justify-between gap-6 px-6 py-10 text-sm">
+    <a class="font-bold" href="/inews/">iNews</a>
+    <nav class="flex flex-wrap gap-5">
+      {header.map(item => <a class="hover:underline" href={item.url}>{item.name}</a>)}
+      <a href="/inews/rss.xml">RSS</a>
+      <a href="https://github.com/loyo-sun/inews">GitHub</a>
+    </nav>
+    <a href="https://github.com/ziazarenda/basic-blog">Basic Blog by Daniel Adrian</a>
+  </div>
+</footer>

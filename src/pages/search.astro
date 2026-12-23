@@ -1,0 +1,23 @@
+---
+import "../styles/search.css";
+
+import Container from "../components/layouts/Container.astro";
+import PageTitle from "../components/ui/PageTitle.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PagefindSearch from "astro-pagefind/components/Search";
+---
+
+<BaseLayout
+    title="Search"
+    description="Search articles and projects from iNews."
+>
+    <Container class="py-12">
+        <PageTitle title="Search" />
+
+        <PagefindSearch
+            id="search"
+            className="pagefind-ui"
+            uiOptions={{ baseUrl: "/inews/", bundlePath: "/inews/pagefind/", showSubResults: true, autofocus: true }}
+        />
+    </Container>
+</BaseLayout>
