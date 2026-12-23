@@ -18,6 +18,8 @@ const {
     ...rest
 } = Astro.props;
 
+// Hidden desktop cards on the homepage should not fetch covers on mobile.
+const home = Astro.url.pathname.replace(/\/+$/, "") === import.meta.env.BASE_URL.replace(/\/+$/, "");
 const fetchPriorityVal =
     loading === "eager" ? (fetchpriority ?? "high") : undefined;
 
@@ -41,7 +43,7 @@ const lqipUrl = isCloudinaryUrl(src) ? lqip(src) : undefined;
                     "absolute inset-0 h-full w-full scale-105 object-cover blur-xl",
                     imageClass,
                 )}
-                loading="eager"
+                loading={home ? "lazy" : "eager"}
                 decoding="async"
             />
         )
@@ -51,7 +53,7 @@ const lqipUrl = isCloudinaryUrl(src) ? lqip(src) : undefined;
         src={src}
         alt={alt}
         class={cn("absolute inset-0 h-full w-full object-cover", imageClass)}
-        loading={loading}
+        loading={home ? "lazy" : loading}
         fetchpriority={fetchPriorityVal}
         {...rest}
     />

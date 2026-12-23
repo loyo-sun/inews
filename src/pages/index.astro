@@ -1,4 +1,5 @@
 ---
+import MobilePosts from "../components/content/MobilePosts.astro";
 import Timeline from "../components/Timeline.astro";
 import {updates} from "../updates";
 import SectionHeader from "../components/ui/SectionHeader.astro";
@@ -30,12 +31,15 @@ const hasContent = latestUpdates.length > 0 ||
     title="iNews"
     description="每天看点认知外的东西。"
 >
-    <Container class="space-y-24 py-12">
+    <Container class="space-y-10 py-6 md:space-y-24 md:py-12">
         {
             hasContent ? (
                 <>
                     {featured.length > 0 && (
-                        <FeaturedContent items={featured} />
+                        <div>
+                            <MobilePosts title="精选内容" items={featured} />
+                            <div class="hidden md:block"><FeaturedContent items={featured} /></div>
+                        </div>
                     )}
 
                     {latestUpdates.length > 0 && (
@@ -46,12 +50,17 @@ const hasContent = latestUpdates.length > 0 ||
                     )}
 
                     {latestPosts.length > 0 && (
-                        <ContentGrid
-                            title="最新文章"
-                            href="/inews/blog"
-                            viewAllText="查看全部文章 →"
-                            items={latestPosts}
-                        />
+                        <div>
+                            <MobilePosts title="最新文章" items={latestPosts} href="/inews/blog/" />
+                            <div class="hidden md:block">
+                                <ContentGrid
+                                    title="最新文章"
+                                    href="/inews/blog"
+                                    viewAllText="查看全部文章 →"
+                                    items={latestPosts}
+                                />
+                            </div>
+                        </div>
                     )}
 
                 </>
