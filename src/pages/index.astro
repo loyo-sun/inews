@@ -42,13 +42,6 @@ const hasContent = latestUpdates.length > 0 ||
                         </div>
                     )}
 
-                    {latestUpdates.length > 0 && (
-                        <section>
-                            <SectionHeader title="最新动态" href="/inews/updates/" viewAllText="查看全部动态 →" />
-                            <div class="-mt-6"><Timeline items={latestUpdates}/></div>
-                        </section>
-                    )}
-
                     {latestPosts.length > 0 && (
                         <div>
                             <MobilePosts title="最新文章" items={latestPosts} href="/inews/blog/" />
@@ -61,6 +54,13 @@ const hasContent = latestUpdates.length > 0 ||
                                 />
                             </div>
                         </div>
+                    )}
+
+                    {latestUpdates.length > 0 && (
+                        <section>
+                            <SectionHeader title="最新动态" href="/inews/updates/" viewAllText="查看全部动态 →" />
+                            <div class="-mt-6"><Timeline items={latestUpdates}/></div>
+                        </section>
                     )}
 
                 </>
