@@ -1,0 +1,31 @@
+---
+interface Props {text:string; label:string}
+const {text,label}=Astro.props;
+---
+<div data-copy-box class="my-6">
+<button type="button" class="cursor-pointer rounded-lg bg-neutral-900 px-5 py-3 font-semibold text-white hover:bg-blue-700 dark:bg-white dark:text-black">{label}</button>
+<span role="status" class="ml-3 text-sm"></span>
+<details class="mt-4">
+<summary class="cursor-pointer text-sm underline underline-offset-4">查看提示词或手动复制</summary>
+<textarea readonly aria-label={label} rows="12" class="mt-4 w-full rounded-lg border border-neutral-400 bg-transparent p-4 text-sm leading-6">{text}</textarea>
+</details>
+</div>
+<script>
+for(const box of document.querySelectorAll<HTMLElement>("[data-copy-box]")){
+ const area=box.querySelector("textarea")!;
+ const status=box.querySelector("span")!;
+ const section=box.closest("[data-study]");
+ const update=()=>{
+   const answers=section?.querySelectorAll<HTMLInputElement>("input");
+   if(answers) area.value=area.defaultValue+"\n我的作答（空白表示待答）\n"+Array.from(answers,(a,i)=>(i+1)+". "+a.value.trim()).join("\n");
+   status.textContent="";
+ };
+ section?.addEventListener("input",update);
+ update();
+ box.querySelector("button")!.addEventListener("click",async()=>{
+   update();
+   try{await navigator.clipboard.writeText(area.value);status.textContent="已复制";}
+   catch{box.querySelector("details")!.open=true;area.focus();area.select();status.textContent="请手动复制选中的文字";}
+ });
+}
+</script>

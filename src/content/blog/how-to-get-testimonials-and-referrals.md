@@ -1,5 +1,10 @@
 ---
 draft: false
+topic: business
+authorId: daniel-adrian
+level: 入门
+concept: 客户口碑与转介绍
+questions: ["想让评价呈现变化，应该问什么？ A 合作前的问题与交付后的结果 B 是否愿意打五星","客户私下给出销售数字，可以直接公开吗？ A 可以 B 应先确认授权范围","希望老学员推荐课程，哪种描述更容易让他想起具体对象？ A 所有想学习的人 B 下周要做首次公开演讲的人"]
 authors:
   - Daniel Adrian
 featured: none

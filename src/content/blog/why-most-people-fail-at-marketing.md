@@ -1,5 +1,10 @@
 ---
 draft: false
+topic: business
+authorId: daniel-adrian
+level: 入门
+concept: 客户旅程阶段匹配
+questions: ["用户第一次刷到你的作品，此时优先做什么？ A 发送报价单 B 展示他能认出的具体问题","报价后多人没有回复，能否直接断定原因是流量不足？ A 能 B 不能","采购方已看过案例并询问交付日期，应优先发什么？ A 基础科普 B 排期和交付范围"]
 authors:
   - Daniel Adrian
 featured: '1'

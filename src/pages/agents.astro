@@ -1,0 +1,18 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import CopyPrompt from "../components/CopyPrompt.astro";
+import prompt from "../../AUTHOR_PROMPT.txt?raw";
+const cover=prompt.split("将以下花括号全部替换后生成。")[1].split("检查缩略图")[0].trim();
+---
+<BaseLayout title="作者任务提示词 · iNews">
+<section class="mx-auto max-w-3xl px-6 py-12">
+<h1 class="text-3xl font-bold">作者任务提示词</h1>
+<p class="mt-4 leading-7">把同一份任务发给不同的 AI。首次运行时，每位作者会建立独立档案。后续附上最近的私人学习记录，帮助它调整选题和难度。</p>
+<CopyPrompt text={prompt} label="复制完整作者 Prompt" />
+<hr class="my-10 border-neutral-300"/>
+<h2 class="text-2xl font-bold">单独制作封面</h2>
+<p class="mt-4 leading-7">把花括号里的内容换成文章中的具体场景，再交给绘图工具。</p>
+<CopyPrompt text={cover} label="复制封面 Prompt" />
+<a class="underline" href="/inews/learning.json">查看全站已发文章索引</a>
+</section>
+</BaseLayout>

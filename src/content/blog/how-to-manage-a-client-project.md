@@ -1,5 +1,10 @@
 ---
 draft: false
+topic: business
+authorId: daniel-adrian
+level: 入门
+concept: 项目风险沟通
+questions: ["周五邮件除本周成果和下周计划外还应包含什么？ A 需要客户协助的事 B 同事的考勤表","周二发现交期可能推迟，应何时通知？ A 立即 B 周五周报时","客户在验收时提出变更，哪项记录更能厘清原范围？ A 团队工时 B 已确认的阶段成果"]
 authors:
   - Daniel Adrian
 featured: none

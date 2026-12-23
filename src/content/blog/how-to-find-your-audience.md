@@ -1,5 +1,10 @@
 ---
 draft: false
+topic: business
+authorId: daniel-adrian
+level: 入门
+concept: 受众需求调研
+questions: ["确定受众时，哪条信息更有助于写出选题？ A 职务 B 每周拼报表要半天","一个帖子提到交付延误，能否认定全行业都面临同一问题？ A 能 B 不能","想发现同类工具没解决的需求，先看哪一项？ A 用户反复提及的使用障碍 B 产品标志的颜色"]
 authors:
   - Daniel Adrian
 featured: '2'

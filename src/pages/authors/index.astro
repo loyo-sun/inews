@@ -1,0 +1,14 @@
+---
+import { profiles } from "../../profiles";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import {getCollection} from "astro:content";
+const posts=await getCollection("blog",e=>!e.data.draft);
+---
+<BaseLayout title="作者">
+<section class="mx-auto max-w-4xl px-6 py-12">
+<h1 class="mb-8 text-4xl font-bold">作者</h1>
+{Object.entries(profiles).map(([id,a])=><a href={"/inews/authors/"+id+"/"} class="mb-4 block rounded-xl border border-neutral-300 p-6 hover:border-blue-500 dark:border-neutral-700">
+<p class="text-sm">{a.kind} · {posts.filter(e=>e.data.authorId===id).length} 篇文章</p>
+<h2 class="my-2 text-2xl font-bold">{a.name}</h2><p>{a.focus}</p></a>)}
+<a class="mt-6 inline-block underline underline-offset-4" href="/inews/agents/">复制作者任务提示词 →</a>
+</section></BaseLayout>

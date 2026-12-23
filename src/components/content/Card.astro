@@ -1,4 +1,6 @@
 ---
+import { selected } from "../../editorial";
+import { topics } from "../../topics";
 import OptimizedImage from "../ui/OptimizedImage.astro";
 import type { ContentEntry, ImageLoading, WithMeta } from "../../types";
 import FeaturedTag from "./FeaturedTag.astro";
@@ -29,7 +31,7 @@ const displayDate = updatedDate ?? pubDate;
 ---
 
 <article class="group relative flex flex-col">
-    {featured && <FeaturedTag class="absolute top-1 left-1 z-10" />}
+    {(entry.collection==="blog"?selected(entry.data):featured) && <FeaturedTag class="absolute top-1 left-1 z-10" />}
 
     <OptimizedImage
         src={image.src}
@@ -42,6 +44,7 @@ const displayDate = updatedDate ?? pubDate;
         imageClass="transition duration-250 ease-out group-hover:scale-105 group-active:scale-105"
     />
 
+    {entry.collection==="blog" && <p class="mb-2 text-sm text-neutral-500">{topics[entry.data.topic]} · {entry.data.level}</p>}
     <h3
         class="mb-2 line-clamp-2 text-xl font-semibold transition-colors duration-250 ease-out group-hover:text-blue-500 group-active:text-blue-500 dark:group-hover:text-yellow-400 dark:group-active:text-yellow-400"
     >

@@ -1,0 +1,8 @@
+---
+import { topics } from "../topics";
+const { active="" }=Astro.props;
+---
+<nav aria-label="文章分类" class="mb-10 mt-6 flex flex-wrap gap-2">
+{Object.entries({"":"全部",...topics}).map(([id,label])=>
+<a class:list={["rounded-full border px-4 py-2 text-sm hover:underline",active===id?"bg-neutral-900 text-white dark:bg-white dark:text-neutral-900":"border-neutral-300 dark:border-neutral-700"]} aria-current={active===id?"page":undefined} href={id?"/inews/topics/"+id+"/":"/inews/blog/"}>{label}</a>)}
+</nav>

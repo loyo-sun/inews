@@ -22,6 +22,7 @@ const collection = entries[0]?.collection;
 <BaseLayout {title} {description} {ogImage}>
     <Container class="py-12">
         <PageTitle {title} />
+        <slot />
 
         {
             entries.length === 0 ? (

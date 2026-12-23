@@ -1,4 +1,5 @@
 ---
+import { selected } from "../editorial";
 import { getCollection } from "astro:content";
 import Container from "../components/layouts/Container.astro";
 import ContentGrid from "../components/layouts/sections/ContentGrid.astro";
@@ -22,9 +23,7 @@ const latestProjects = sortedProjects
     .slice(0, 2)
     .map((project) => attachMeta(project));
 
-const featured = [...allPosts, ...allProjects]
-    .filter((item) => item.data.featured !== undefined)
-    .sort((a, b) => (a.data.featured ?? 0) - (b.data.featured ?? 0));
+const featured = sortedPosts.filter(post=>selected(post.data)).slice(0,3);
 
 const hasContent =
     featured.length > 0 || latestPosts.length > 0 || latestProjects.length > 0;

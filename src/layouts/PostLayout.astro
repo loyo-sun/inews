@@ -1,5 +1,7 @@
 ---
 import { getCollection, render } from "astro:content";
+import { profiles } from "../profiles";
+import Study from "../components/Study.astro";
 import Article from "../components/content/Article.astro";
 import PostMeta from "../components/content/PostMeta.astro";
 import PostNavigation from "../components/content/PostNavigation.astro";
@@ -15,6 +17,7 @@ interface Props {
 }
 
 const { entry } = Astro.props;
+if(entry.collection==="blog" && (!Object.hasOwn(profiles,entry.data.authorId)||profiles[entry.data.authorId].name!==entry.data.authors[0])) throw Error("请先建立与署名一致的作者档案："+entry.id);
 
 const { Content, headings } = await render(entry);
 
@@ -61,6 +64,7 @@ const nextPost = allPostsInCollection[postIndex - 1];
             </Prose>
         </div>
         
+        {entry.collection==="blog" && <Study {entry} />}
         <PostNavigation {prevPost} {nextPost} />
     </Article>
 

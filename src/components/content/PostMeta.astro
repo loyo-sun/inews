@@ -1,4 +1,7 @@
 ---
+import { selected } from "../../editorial";
+import { profiles } from "../../profiles";
+import { topics } from "../../topics";
 import { getEntry } from "astro:content";
 import FeaturedTag from "./FeaturedTag.astro";
 import FormattedDate from "./FormattedDate.astro";
@@ -34,7 +37,7 @@ const repoUrl = "repoUrl" in data ? data.repoUrl : undefined;
 ---
 
 <header class="mb-12">
-    {featured && <FeaturedTag />}
+    {(entry.collection==="blog"?selected(entry.data):featured) && <FeaturedTag />}
 
     <h1
         data-pagefind-meta="title"
@@ -46,13 +49,7 @@ const repoUrl = "repoUrl" in data ? data.repoUrl : undefined;
     <div class="flex flex-wrap gap-6 text-gray-700 dark:text-gray-300">
         <div class="flex items-center gap-2">
             <Icon name="lucide:user-pen" class="size-5" />
-            <span
-                >{
-                    authors.length > 0
-                        ? authors.join(", ")
-                        : SITE_SETTINGS.owner
-                }</span
-            >
+            {entry.collection==="blog" ? <a class="underline underline-offset-4" href={"/inews/authors/"+entry.data.authorId+"/"}>{profiles[entry.data.authorId].name}</a> : <span>{authors.join(", ") || SITE_SETTINGS.owner}</span>}
         </div>
         <div class="flex items-center gap-2">
             <Icon name="lucide:calendar" class="size-5" />
@@ -82,6 +79,7 @@ const repoUrl = "repoUrl" in data ? data.repoUrl : undefined;
             }
         </div>
 
+        {entry.collection==="blog" && <a data-pagefind-filter="分类" href={"/inews/topics/"+entry.data.topic+"/"}>{topics[entry.data.topic]} · {entry.data.level}</a>}
         {license && <PostCopyright {license} />}
     </div>
 

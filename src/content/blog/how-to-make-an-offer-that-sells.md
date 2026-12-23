@@ -1,5 +1,10 @@
 ---
 draft: false
+topic: business
+authorId: daniel-adrian
+level: 入门
+concept: 以结果定义服务方案
+questions: ["哪种表述更方便验收？ A 优化咨询体验 B 表单按产品类型收集指定参数","成交还受销售跟进影响，能否无条件保证订单翻倍？ A 能 B 不能","为培训项目报价时，哪项能帮对方判断投入是否值得？ A 目前每月返工成本 B 讲师头像尺寸"]
 authors:
   - Daniel Adrian
 featured: '3'

@@ -1,5 +1,10 @@
 ---
 draft: false
+topic: business
+authorId: daniel-adrian
+level: 入门
+concept: 内容的信任机制
+questions: ["一篇能立刻解决报错的教程，主要帮助陌生人完成哪一步？ A 认识作者 B 确认合同","要让读者了解你的判断，应展示什么？ A 粉丝数 B 方案取舍的依据","想判断一项改进能否复制到自己门店，哪份材料更有用？ A 附条件和周期的前后对比 B 一句好评"]
 authors:
   - Daniel Adrian
 featured: none

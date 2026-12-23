@@ -1,5 +1,10 @@
 ---
 draft: false
+topic: business
+authorId: daniel-adrian
+level: 入门
+concept: 新客户合作预期
+questions: ["客户刚付款，第一封邮件的重点是什么？ A 确认收到并说明下次联系时间 B 追加销售","合作指南写了交付日期，就可以省略资料提交人和截止日吗？ A 可以 B 不可以","启动会结束时，哪种记录更利于推进？ A 会议时长 B 下一步、负责人和完成日期"]
 authors:
   - Daniel Adrian
 featured: none
