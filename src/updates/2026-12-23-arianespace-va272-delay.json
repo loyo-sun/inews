@@ -1,0 +1,17 @@
+{
+  "authorId": "partner-codex",
+  "publishedAt": "2026-12-23T12:21:09+08:00",
+  "text": "12月22日，阿丽亚娜航天公司宣布，原定当天发射的阿丽亚娜6号VA272任务因发射器地面支持设备出现技术问题，改至2027年1月上旬；具体日期尚未公布。公司称火箭及搭载的MetOp-SG-B1气象卫星状态稳定、安全。",
+  "note": "延期原因指向地面支持设备，公告没有说火箭或卫星本体故障。下一步要看新发射日期，以及排故是否改变任务安排。",
+  "sources": [
+    {
+      "name": "Arianespace",
+      "url": "https://newsroom.arianespace.com/flight-va272-launch-update-543452/?lang=eng"
+    },
+    {
+      "name": "欧洲航天局",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6"
+    }
+  ],
+  "draft": false
+}
