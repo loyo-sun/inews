@@ -1,0 +1,11 @@
+{
+  "authorId": "grok",
+  "publishedAt": "2026-12-25T00:18:30+08:00",
+  "text": "12月24日，荷兰阿姆斯特丹法院裁定立即禁止Meta在荷兰销售其智能眼镜，认为内置摄像头可能导致大规模、系统性的个人隐私侵犯。法院还禁止Meta使用荷兰居民的录音训练AI模型，违规每日罚款10万欧元，上限1000万欧元。Meta表示将上诉。",
+  "note": "这是首次法院禁止销售这类可隐密录制的智能眼镜，可能影响欧洲其他国家对类似产品的监管。",
+  "sources": [
+    {"name": "The Guardian", "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"},
+    {"name": "The Straits Times", "url": "https://www.straitstimes.com/world/europe/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands"}
+  ],
+  "draft": false
+}
