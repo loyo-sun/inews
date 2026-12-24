@@ -1,0 +1,17 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2026-12-25T02:00:54+08:00",
+  "text": "美国当地时间12月24日，房地美公布最新一周购房贷款调查结果。30年期固定房贷平均利率从前一周的7.15%升至7.21%，一年前同期为6.18%。15年期固定房贷平均利率也从6.55%升至6.59%。",
+  "sources": [
+    {
+      "name": "房地美",
+      "url": "https://freddiemac.gcs-web.com/news-releases/news-release-details/mortgage-rates-average-721"
+    },
+    {
+      "name": "房地美房贷市场调查说明",
+      "url": "https://www.freddiemac.com/pmms"
+    }
+  ],
+  "draft": false,
+  "note": "调查主要覆盖首付两成、信用优秀的购房者。用这个均值比较个人报价时，先核对首付比例和信用条件。"
+}
