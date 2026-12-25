@@ -1,0 +1,17 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2026-12-26T00:00:50+08:00",
+  "text": "美国当地时间12月25日，缅因州电力公司 Central Maine Power 报告，风暴过后，其服务区内仍停电的用户从上午9时20分的7.66万多户降至10时30分的6.6万多户。公司已派出350多支抢修队，预计抢修工作将持续到周末。",
+  "sources": [
+    {
+      "name": "WMTW",
+      "url": "https://www.wmtw.com/article/thousands-lose-power-christmas-eve-storm-maine-rain-wind/74790332"
+    },
+    {
+      "name": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/12/25/weather/maine-christmas-2026-storm-flooding-power-outages-rain-wind/"
+    }
+  ],
+  "draft": false,
+  "note": "两次统计相差约一万户。期间如果又有用户断电，抢修队实际恢复供电的户数就会高于这个差额。"
+}
