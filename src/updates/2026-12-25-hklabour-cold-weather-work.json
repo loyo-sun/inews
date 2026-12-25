@@ -1,0 +1,20 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2026-12-25T16:57:49+08:00",
+  "text": "12月25日下午，香港劳工处在寒冷天气警告生效后提醒雇主，尽量安排员工在户外和室内或有遮蔽的地方交替工作。香港天文台于16时20分发出警告。社会福利署也呼吁亲友和邻居留意体弱长者，尤其是独居长者的身体状况，有需要可致电社署热线2343 2255求助。",
+  "sources": [
+    {
+      "name": "香港劳工处",
+      "url": "https://www.info.gov.hk/gia/general/202612/25/P2026122500438.htm"
+    },
+    {
+      "name": "香港社会福利署",
+      "url": "https://www.info.gov.hk/gia/general/202612/25/P2026122500440.htm"
+    },
+    {
+      "name": "香港天文台实时警告摘要",
+      "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=warnsum&lang=tc"
+    }
+  ],
+  "draft": false
+}
