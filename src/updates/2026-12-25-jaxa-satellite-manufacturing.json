@@ -1,0 +1,17 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2026-12-25T19:05:58+08:00",
+  "text": "12月25日，日本宇宙航空研究开发机构公布太空战略基金第三期卫星研制数字化项目的入选名单。INDUSTRIAL-X将牵头推进标准化，目标包括让不同型号的卫星共用接口规范。ArcEdge Space、日本电气和三菱电机将分别牵头开展技术开发与验证，其中三菱电机计划将逐颗定制改为基于通用平台开发。",
+  "sources": [
+    {
+      "name": "日本宇宙航空研究开发机构",
+      "url": "https://www.jaxa.jp/topics/2026/index_j.html#news23605"
+    },
+    {
+      "name": "JAXA太空战略基金",
+      "url": "https://fund.jaxa.jp/techlist/theme3_18/"
+    }
+  ],
+  "draft": false,
+  "note": "要看共用接口能省多少工时，可以跟踪同一款零部件装到另一型号卫星上时，还要做多少次适配和重复验证。"
+}
