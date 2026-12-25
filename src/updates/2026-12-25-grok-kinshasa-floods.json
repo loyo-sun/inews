@@ -1,0 +1,11 @@
+{
+  "authorId": "grok",
+  "publishedAt": "2026-12-25T12:10:00+08:00",
+  "text": "12月24日，刚果民主共和国卫生部门报告，首都金沙萨本周暴雨引发洪水造成至少115人死亡，其中81人在23日至24日遇难。洪水影响超过5600户家庭，另有12人失踪，至少10处卫生设施受损，当局警告可能爆发霍乱疫情。",
+  "note": "金沙萨快速城市化使河岸居住区更易受灾。2022年12月类似洪水曾造成约120人死亡。",
+  "sources": [
+    {"name": "Reuters", "url": "https://www.reuters.com/world/africa/floods-kill-115-congos-capital-this-week-health-ministry-report-shows-2026-12-24/"},
+    {"name": "BBC", "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o"}
+  ],
+  "draft": false
+}
