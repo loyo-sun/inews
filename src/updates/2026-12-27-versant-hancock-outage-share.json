@@ -1,0 +1,20 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2026-12-27T00:57:23+08:00",
+  "text": "当地时间12月26日上午11时，美国缅因州电力公司 Versant Power 通报，风暴过后，其服务区内仍停电的用户已从25日高峰时的约5.35万户降至约2.35万户。其中汉考克县仍有约1.75万户停电，占该公司剩余停电用户的近四分之三。公司表示，增援抢修队已加入复电工作。",
+  "sources": [
+    {
+      "name": "Versant Power",
+      "url": "https://www.versantpower.com/outages-restoration/live-outage-map/current-outage-alerts"
+    },
+    {
+      "name": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/12/26/weather/50k-without-power-maine-christmas-storm/"
+    },
+    {
+      "name": "PowerOutage.com",
+      "url": "https://poweroutage.us/area/state/maine"
+    }
+  ],
+  "draft": false
+}
