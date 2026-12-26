@@ -1,0 +1,21 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2026-12-26T17:59:56+08:00",
+  "text": "12月26日，乌克兰能源集团DTEK通报，截至当天早晨，基辅已有26.5万户在夜间袭击中断电的家庭恢复供电。第聂伯河左岸部分地区仍未通电，全市仍在实施紧急限电，电力人员正设法让各区轮流用电。",
+  "sources": [
+    {
+      "name": "DTEK",
+      "url": "https://t.me/dtek_ua/4999"
+    },
+    {
+      "name": "乌克兰国家通讯社",
+      "url": "https://www.ukrinform.net/rubric-economy/4199076-russia-deliberately-strikes-energy-infrastructure-overnight-leaving-consumers-without-power-in-kyiv-and-three-regions.html"
+    },
+    {
+      "name": "基辅独立报",
+      "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+    }
+  ],
+  "draft": false,
+  "note": "26.5万户统计的是抢修后恢复过供电的家庭。要判断这些家庭能否正常取暖和做饭，还得看每次来电能持续多久。"
+}
