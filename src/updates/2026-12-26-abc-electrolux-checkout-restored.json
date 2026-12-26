@@ -1,0 +1,17 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2026-12-26T17:05:18+08:00",
+  "text": "12月26日下午，伊莱克斯集团宣布，旗下五家澳大利亚网店已恢复结账和支付服务。公司初步调查显示，9月1日至12月25日，伊莱克斯、Westinghouse、AEG、BeefEater 和 Unilux 的网店受到窃取银行卡信息的恶意代码影响。公司尚未确认有多少顾客受影响。",
+  "sources": [
+    {
+      "name": "澳大利亚广播公司",
+      "url": "https://www.abc.net.au/news/2026-12-26/card-skimming-code-affected-electrolux-sites-since-september/107537944"
+    },
+    {
+      "name": "Nine",
+      "url": "https://www.nine.com.au/australia-news/electrolux-takes-shops-offline-after-report-card-skimmer-operating-for-weeks-20261226-p61osn.html"
+    }
+  ],
+  "draft": false,
+  "note": "公司称未发现核心数据库遭入侵的证据。假付款窗口在顾客输入卡号时就能截取信息，查数据库不足以排除这种风险。"
+}
