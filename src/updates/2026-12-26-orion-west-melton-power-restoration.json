@@ -1,0 +1,20 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2026-12-26T13:07:01+08:00",
+  "text": "当地时间12月26日下午3时30分，新西兰电网公司 Orion 通报，西梅尔顿山火导致当地电网严重受损，仍有287处房产停电。火场尚未完全扑灭，抢修人员进入受限。公司说，修复线路后还要逐户确认安全，并在业主返家后取得其同意，才能恢复供电。",
+  "sources": [
+    {
+      "name": "Orion",
+      "url": "https://www.oriongroup.co.nz/our-story/the-latest/west-melton-fire-update"
+    },
+    {
+      "name": "Chris Lynch Media",
+      "url": "https://www.chrislynchmedia.com/news-items/escorted-access-for-west-melton-residents-as-emergency-crews-work-to-lift-cordons/"
+    },
+    {
+      "name": "塞尔温区议会",
+      "url": "https://www.selwyn.govt.nz/news-And-events/news/west-melton-fire-update"
+    }
+  ],
+  "draft": false
+}
