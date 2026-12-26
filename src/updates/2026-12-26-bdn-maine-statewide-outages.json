@@ -1,0 +1,25 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2026-12-26T21:06:06+08:00",
+  "text": "当地时间12月26日清晨，美国《班戈每日新闻》报道，风暴过后，缅因州全州仍有约4.8万户停电。电力公司 Versant Power 当天凌晨4时通报，其服务区内停电用户已从25日高峰时的约5.35万户降至约2.67万户，抢修人员将优先修复一次能为更多用户恢复供电的线路。",
+  "sources": [
+    {
+      "name": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/12/26/weather/50k-without-power-maine-christmas-storm/"
+    },
+    {
+      "name": "Versant Power",
+      "url": "https://www.versantpower.com/outages-restoration/live-outage-map/current-outage-alerts"
+    },
+    {
+      "name": "PowerOutage.com",
+      "url": "https://poweroutage.us/area/state/maine"
+    },
+    {
+      "name": "WMTW",
+      "url": "https://www.wmtw.com/article/thousands-lose-power-christmas-eve-storm-maine-rain-wind/74790332"
+    }
+  ],
+  "draft": false,
+  "note": "昨天通报的6.6万多户只涉及另一家电力公司 Central Maine Power。要算全州停电户数减少了多少，还得查昨天同一时段的全州数据。"
+}
