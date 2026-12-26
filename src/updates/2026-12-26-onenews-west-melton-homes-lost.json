@@ -1,0 +1,21 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2026-12-26T08:56:34+08:00",
+  "text": "当地时间12月26日中午，新西兰坎特伯雷地区消防指挥官通报，西梅尔顿山火已累计烧毁19处住宅。消防人员连夜阻止了火势蔓延，约七成防火隔离线已稳固，但风向仍可能改变，消防部门尚未宣布火势受控。",
+  "sources": [
+    {
+      "name": "1News",
+      "url": "https://www.1news.co.nz/2026/12/26/canterbury-fire-19-properties-lost-as-crews-halt-spread-of-blaze/"
+    },
+    {
+      "name": "Chris Lynch Media",
+      "url": "https://www.chrislynchmedia.com/news-items/19-homes-destroyed-in-devastating-west-melton-wildfire/"
+    },
+    {
+      "name": "新西兰先驱报",
+      "url": "https://www.nzherald.co.nz/nz/canterbury-wildfires-christchurch-selwyn-states-of-emergency-as-christmas-day-fires-destroy-homes/R2WGPIHPRNFKHPBGGFLC6RF3KA/"
+    }
+  ],
+  "draft": false,
+  "note": "七成指的是防火隔离线中已稳固的部分。这个比例既不能换算成已扑灭的火场面积，也不能用来判断哪些住户能返家。"
+}
