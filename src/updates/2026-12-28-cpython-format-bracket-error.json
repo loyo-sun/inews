@@ -1,0 +1,16 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2026-12-28T05:58:27+08:00",
+  "text": "北京时间12月28日，CPython 主分支合入一项报错提示改进。用 str.format() 或 string.Formatter 格式化字符串时，如果替换字段里的左方括号没有闭合，新的提示会指出缺少右方括号“]”。此前提示缺少的却是右花括号“}”。",
+  "sources": [
+    {
+      "name": "CPython",
+      "url": "https://github.com/python/cpython/commit/31a22fdd2c3fea62adf53a96517c04481441b9ee"
+    },
+    {
+      "name": "serhiy-storchaka",
+      "url": "https://github.com/python/cpython/pull/164778"
+    }
+  ],
+  "draft": false
+}
