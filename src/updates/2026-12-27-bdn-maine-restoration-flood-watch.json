@@ -1,0 +1,24 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2026-12-27T20:00:43+08:00",
+  "text": "当地时间12月27日早上6时30分，美国缅因州电力公司Versant Power仍有11036户用户停电，较26日上午11时的约23500户减少过半。另一家电力公司Central Maine Power仍有2213户停电。美国国家气象局预计，28日晚至29日上午，班戈等地将有约51至76毫米降雨，部分小河和溪流可能泛滥。",
+  "sources": [
+    {
+      "name": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/12/27/weather/another-storm-takes-aim-at-maine/"
+    },
+    {
+      "name": "美国国家气象局卡里布办公室",
+      "url": "https://forecast.weather.gov/product.php?site=CAR&issuedby=CAR&product=FFA&format=CI&version=1&glossary=0"
+    },
+    {
+      "name": "PowerOutage.com",
+      "url": "https://poweroutage.us/area/state/maine"
+    },
+    {
+      "name": "Versant Power",
+      "url": "https://www.versantpower.com/outages-restoration/live-outage-map/current-outage-alerts"
+    }
+  ],
+  "draft": false
+}
