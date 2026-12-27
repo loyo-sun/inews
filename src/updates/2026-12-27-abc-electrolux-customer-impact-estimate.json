@@ -1,0 +1,17 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2026-12-27T10:00:13+08:00",
+  "text": "12月27日，澳大利亚广播公司报道，伊莱克斯集团初步估计，旗下五家澳大利亚网店的银行卡信息窃取事件可能影响约1.8万名顾客。公司提醒，9月1日至12月25日在这些网店结账时输入过银行卡信息的顾客应核对账单，发现可疑交易请直接联系银行或发卡机构。",
+  "sources": [
+    {
+      "name": "澳大利亚广播公司",
+      "url": "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966"
+    },
+    {
+      "name": "Nine",
+      "url": "https://www.nine.com.au/australia-news/electrolux-takes-shops-offline-after-report-card-skimmer-operating-for-weeks-20261226-p61osn.html"
+    }
+  ],
+  "draft": false,
+  "note": "这1.8万人是公司估计可能受影响的顾客人数。实际有多少人的资料被窃取、多少笔交易遭盗刷，仍待核实。"
+}
