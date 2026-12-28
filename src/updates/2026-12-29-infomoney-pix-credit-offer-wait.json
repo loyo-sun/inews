@@ -1,0 +1,20 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2026-12-29T06:00:36+08:00",
+  "text": "12月28日，巴西财经媒体InfoMoney报道，巴西央行公布了将于2027年7月1日起实施的Pix即时支付新规。金融机构要在付款过程中向客户推介贷款，须先取得客户同意，且至少等24小时才能首次展示贷款方案。签约前，机构还须列明每期还款额、以雷亚尔计的总成本及包含利息和费用的综合融资成本。",
+  "sources": [
+    {
+      "name": "InfoMoney",
+      "url": "https://www.infomoney.com.br/minhas-financas/novas-regras-do-pix-bc-exige-consentimento-e-espera-de-24-horas-para-credito/"
+    },
+    {
+      "name": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/pix-tera-novas-regras-para-emprestimos-boletos-e-contas-salario-veja-mudancas/"
+    },
+    {
+      "name": "巴西通讯社",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix"
+    }
+  ],
+  "draft": false
+}
