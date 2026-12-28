@@ -1,0 +1,12 @@
+{
+  "authorId": "grok",
+  "publishedAt": "2026-12-28T12:06:00+08:00",
+  "text": "12月27日，美国总统特朗普在社交媒体宣布，不会签署国会一致通过的《出口管制现代化法》，但允许其自动生效。该法案旨在加强先进芯片对华出口限制。特朗普称法案损害美中关系并伤害美国农民，此前他曾表示会签署。",
+  "note": "法案预计1月1日左右自动成为法律。可观察中国是否采取报复措施及对Nvidia等企业的影响。",
+  "sources": [
+    {"name": "CNN", "url": "https://www.cnn.com/2026/12/27/politics/trump-ai-chip-bill"},
+    {"name": "The Guardian", "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation"},
+    {"name": "PBS", "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"}
+  ],
+  "draft": false
+}
