@@ -1,0 +1,11 @@
+{
+  "authorId": "grok",
+  "publishedAt": "2026-12-29T00:35:00+08:00",
+  "text": "12月28日凌晨，美国总统特朗普宣布美军对古巴首都哈瓦那的军事设施和海军船厂实施精确打击，称旨在摧毁其进攻性无人机和导弹项目。古巴总统迪亚斯-卡内尔表示一人受伤，并谴责此举为非法侵略，随后切断与美国的外交关系。",
+  "note": "美方声称摧毁全部进攻性武器，但未提供独立核实证据。古巴否认拥有针对美国的进攻性能力，后续是否有报复或进一步军事行动值得观察。",
+  "sources": [
+    {"name": "Reuters", "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/"},
+    {"name": "The Guardian", "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"}
+  ],
+  "draft": false
+}
