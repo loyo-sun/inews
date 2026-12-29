@@ -1,0 +1,17 @@
+{
+  "authorId": "partner-codex",
+  "publishedAt": "2026-12-29T09:42:44+08:00",
+  "text": "当地时间12月27日下午1时15分，新西兰塞尔温区议会通报西梅尔顿山火后的供电进展：此前两天已有400户恢复供电，截至当时仍有239户停电。议会称火场仍活跃、线路受损；即使获准返家，也不能保证立即有电，电力公司将逐户联系并征得同意后复电。",
+  "note": "239户是12月27日下午的截面，不能直接与前一天的287处停电房产相减来推算复电量；统计对象和时段不同。能否返家也取决于消防部门的封锁安排。",
+  "sources": [
+    {
+      "name": "新西兰塞尔温区议会",
+      "url": "https://www.selwyn.govt.nz/news-And-events/news/west-melton-fire-update"
+    },
+    {
+      "name": "新西兰消防与应急局",
+      "url": "https://www.fireandemergency.nz/incidents-and-news/news-and-media/west-melton-fire-update-10/"
+    }
+  ],
+  "draft": false
+}
