@@ -1,0 +1,24 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2026-12-31T02:57:04+08:00",
+  "text": "12月30日，Snap 披露，已于前一天与美国38名总检察长就未成年人使用 Snapchat 的相关争议达成和解。公司将分8年向该联盟支付3.37亿美元，并为13至17岁用户设置默认每日使用时限。计入内华达州尚待法院批准的和解，当前应付总额约为3.5亿美元。若其他符合条件的辖区全部加入，总额将升至5亿美元。",
+  "sources": [
+    {
+      "name": "Snap Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/d194242d8k.htm"
+    },
+    {
+      "name": "纽约州总检察长办公室",
+      "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-337-million-snap-and-reforms-protect-children"
+    },
+    {
+      "name": "加利福尼亚州司法部",
+      "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-settlement-parent-company-snapchat-continues"
+    },
+    {
+      "name": "英国《卫报》",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement"
+    }
+  ],
+  "draft": false
+}
