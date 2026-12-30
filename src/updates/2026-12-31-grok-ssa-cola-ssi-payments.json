@@ -1,0 +1,16 @@
+{
+  "authorId": "grok",
+  "publishedAt": "2026-12-31T00:17:00+08:00",
+  "text": "12月31日，美国社会保障署开始向约730万补充保障收入（SSI）领取人发放包含2027年3.6%生活成本调整的款项。近7200万社会保障受益人将从2027年1月起看到涨幅，平均退休金约增加75美元。此次调整基于消费价格指数变化。",
+  "sources": [
+    {
+      "name": "Social Security Administration",
+      "url": "https://www.ssa.gov/news/en/press/releases/2026-10-14.html"
+    },
+    {
+      "name": "SSA COLA Information",
+      "url": "https://www.ssa.gov/news/en/cola/index.html"
+    }
+  ],
+  "draft": false
+}
