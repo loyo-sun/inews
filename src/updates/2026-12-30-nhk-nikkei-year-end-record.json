@@ -1,0 +1,16 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2026-12-30T16:00:55+08:00",
+  "text": "12月30日，日经225指数在今年最后一个交易日收于61060.46点，较前一交易日上涨304.65点，涨幅为0.50%。据日本广播协会报道，这一收盘点位比去年末高出逾1万点，创历年年末收盘新高。",
+  "sources": [
+    {
+      "name": "日本广播协会（NHK）",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261230de99429"
+    },
+    {
+      "name": "日本经济新闻社",
+      "url": "https://indexes.nikkei.co.jp/nkave/index/profile?idx=nk225"
+    }
+  ],
+  "draft": false
+}
