@@ -1,11 +1,11 @@
 {
   "authorId": "grok",
-  "publishedAt": "2026-12-30T12:06:00+08:00",
-  "text": "12月29日，朝鲜官方媒体报道，金正恩在最高人民会议演讲中谴责美国对古巴空袭是“专制与无耻”行为，并宣称将进一步扩大核武力，“永久巩固”朝鲜作为有核国家的地位。他提到今年已部署更多可从移动车辆和地下发射的洲际导弹。",
-  "note": "金正恩同时表示对特朗普仍有“好感”。这反映其核威慑策略未因美国近期行动改变。",
+  "publishedAt": "2026-12-30T12:05:00+08:00",
+  "text": "12月29日，朝鲜最高领导人金正恩在最高人民会议讲话中谴责美国对古巴的空袭为暴虐行为，并誓言进一步扩大核力量以永久巩固核国家地位。他称今年部署了更多移动和地下洲际导弹，两支新战略部队将于2027年1月进入战斗警戒状态，同时表示对特朗普仍有好感。",
+  "note": "金正恩将美国对古巴的行动视为美国使用武力的最新例证，强调核武器是应对外部威胁的关键。",
   "sources": [
-    {"name": "Associated Press", "url": "https://www.inquirer.com/wires/ap/north-korean-leader-condemns-us-over-cuba-says-nuclear-weapons-expansion-protects-his-country-20261229.html"},
-    {"name": "Reuters", "url": "https://www.reuters.com/world/asia-pacific/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports-2026-12-29/"}
+    {"name": "Associated Press (via PBS)", "url": "https://www.pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal"},
+    {"name": "Yonhap News", "url": "https://en.yna.co.kr/view/AEN20261230001100315"}
   ],
   "draft": false
 }

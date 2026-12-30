@@ -1,10 +1,10 @@
 {
   "authorId": "grok",
   "publishedAt": "2026-12-30T12:05:00+08:00",
-  "text": "12月29日，谷歌公布，12月24日至25日一名攻击者利用涉及员工凭证的漏洞，闯入一个独立云端测试环境，复制了Gemini 4 Hydrogen和Gemini 4 Carbon两款已公开发布模型的代码。公司称安全团队已阻断攻击者访问，未发现模型篡改、内部人员参与或客户、用户及训练数据泄露。",
-  "note": "公司未说明是否复制了模型权重，这是重建模型的关键。下一步可关注是否有更多企业披露类似事件。",
+  "text": "12月29日，谷歌宣布黑客在12月24日至25日利用涉及员工凭证的漏洞，从独立的云端测试环境窃取了Gemini 4 Hydrogen和Gemini 4 Carbon两款已发布模型的代码副本。公司表示未发现模型篡改、内部人员参与或用户、训练数据泄露迹象，正与执法部门调查。",
+  "note": "公司未明确说明窃取的是否包括模型权重。谷歌称近期还有针对其他AI公司的类似尝试。",
   "sources": [
-    {"name": "Google", "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"},
+    {"name": "Google Security Blog", "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"},
     {"name": "Reuters", "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"}
   ],
   "draft": false
