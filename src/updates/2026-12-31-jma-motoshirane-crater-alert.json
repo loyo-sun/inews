@@ -1,0 +1,16 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2026-12-31T07:01:11+08:00",
+  "text": "当地时间12月31日5时40分，日本气象厅将群马县草津白根山的本白根山喷发警戒级别从1级上调至2级，限制进入火山口周边区域。当天4时30分左右起，附近火山性地震和火山微动增多。气象厅提醒，若发生喷发，距火山口约1公里以内需警惕大块飞石。",
+  "sources": [
+    {
+      "name": "日本气象厅",
+      "url": "https://www.data.jma.go.jp/vois/data/report/volinfo/VJ20261231054000_351.html"
+    },
+    {
+      "name": "日本广播协会（NHK）",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99576"
+    }
+  ],
+  "draft": false
+}
