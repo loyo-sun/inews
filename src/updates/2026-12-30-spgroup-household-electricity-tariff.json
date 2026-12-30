@@ -1,0 +1,17 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2026-12-30T13:06:30+08:00",
+  "text": "12月30日，新加坡能源集团宣布，2027年第一季度家庭用电的受管制电价将比上季度上涨7.3%，每千瓦时税前增加2.09新分。按四房式组屋家庭平均用电量估算，每月电费将增加7.86新元，未计消费税。",
+  "sources": [
+    {
+      "name": "新加坡能源集团",
+      "url": "https://www.spgroup.com.sg/about-us/media-resources/news-and-media-releases/Electricity-Tariff-Revision-for-the-Period-1-January-to-31-March-2027"
+    },
+    {
+      "name": "海峡时报",
+      "url": "https://www.straitstimes.com/singapore/electricity-tariff-for-singapore-households-to-increase-by-7-3-in-first-quarter-of-2027"
+    }
+  ],
+  "draft": false,
+  "note": "这次调价的能源成本按2026年10月1日至12月15日的天然气均价核算。12月下半月的气价不在这次计算范围内。"
+}
