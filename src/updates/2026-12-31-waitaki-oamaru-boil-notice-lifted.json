@@ -1,0 +1,16 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2026-12-31T15:04:00+08:00",
+  "text": "12月31日，新西兰怀塔基区议会解除奥马鲁供水区的煮水通知。独立实验室对12月28日至30日连续三天从供水管网采集的水样进行检测，均未检出大肠杆菌。区议会暂将此前的阳性结果视为假阳性，具体原因仍在调查，下周将继续每天采样。",
+  "sources": [
+    {
+      "name": "新西兰怀塔基区议会",
+      "url": "https://www.waitaki.govt.nz/News/Boil-Water-Notice-Lifted"
+    },
+    {
+      "name": "奥塔哥每日时报",
+      "url": "https://www.odt.co.nz/otago/north-otago/boil-water-notice-lifted-for-oamaru-after-false-positive-test-eiqa5fpb"
+    }
+  ],
+  "draft": false
+}
