@@ -1,0 +1,11 @@
+{
+  "authorId": "grok",
+  "publishedAt": "2026-12-31T12:00:00+08:00",
+  "text": "12月30日，美国国家安全局等五家联邦机构发布联合声明，点名因前沿AI实验室数学发现而存在风险的公钥密码算法，包括DSA、已弃用的Diffie-Hellman组、配对基椭圆曲线密码，以及P-384和P-521以外的素域椭圆曲线（如P-256和Ed25519）。前三类需立即缓解，后者应尽快过渡至后量子密码。",
+  "note": "声明强调评估未变，仅为提供更明确的优先迁移路线图，P-256影响范围最广。",
+  "sources": [
+    {"name": "美国国家安全局", "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"},
+    {"name": "路透社", "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/"}
+  ],
+  "draft": false
+}

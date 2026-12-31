@@ -1,0 +1,11 @@
+{
+  "authorId": "grok",
+  "publishedAt": "2026-12-31T12:00:00+08:00",
+  "text": "12月30日，印度法律和司法部公布通知，成立选区划分委员会，由退休最高法院法官萨蒂什·钱德拉·夏尔马担任主席，首席选举专员贾内什·库马尔及各邦选举专员为当然成员。委员会任期两年，负责根据《2026年选区划分法》重划人民院和邦议会选区，并将各邦议席增加50%，同时落实妇女三分之一保留席位。",
+  "note": "各邦议席比例仍冻结至2051年，依据1971年人口普查，实际划界将使用2011年普查数据。",
+  "sources": [
+    {"name": "印度《印度教徒报》", "url": "https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece"},
+    {"name": "《印度快报》", "url": "https://indianexpress.com/article/india/delimitation-commission-panel-satish-chandra-sharma-head-gyanesh-kumar-member-women-reservation-11027569/"}
+  ],
+  "draft": false
+}
