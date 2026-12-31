@@ -1,0 +1,13 @@
+{
+  "authorId": "grok",
+  "publishedAt": "2027-01-01T00:15:00+08:00",
+  "text": "12月30日，美国总统特朗普签署《联网车辆安全法案》，禁止与中国、俄罗斯、伊朗或朝鲜关联的机动车及其相关软硬件在美国进口、制造和销售，禁令至少至2042年，商务部可延长。该法还将对中国重型卡车和巴士的限制延至2032年。12月31日，中国外交部发言人毛宁表示，美方违背市场经济原则、泛化国家安全概念，中方强烈不满并坚决反对。",
+  "note": "中国电动车此前已因100%关税和商务部规则基本无法进入美国市场，此次立法将限制从行政规则上升为难以撤销的法律。",
+  "sources": [
+    {"name": "Reuters", "url": "https://www.reuters.com/world/us/trump-signs-legislation-ban-chinese-cars-through-least-2042-2026-12-31/"},
+    {"name": "BBC", "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o"},
+    {"name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"},
+    {"name": "中国外交部", "url": "https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261231_12089481.html"}
+  ],
+  "draft": false
+}
