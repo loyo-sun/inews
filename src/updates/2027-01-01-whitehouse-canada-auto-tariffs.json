@@ -1,0 +1,20 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2027-01-01T07:06:13+08:00",
+  "text": "12月31日，美国总统特朗普签署公告，将附件所列加拿大产乘用车和核心汽车零部件的附加关税税率提高至35%。符合美墨加协定优惠条件的产品，仅按非美国成分的价值计征这项关税。具体生效日由美国商务部在《联邦公报》刊登的通知指定，最迟为通知发布后一周。",
+  "sources": [
+    {
+      "name": "美国白宫",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/"
+    },
+    {
+      "name": "CBS News",
+      "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
+    },
+    {
+      "name": "美国全国公共广播电台（NPR）",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
+    }
+  ],
+  "draft": false
+}
