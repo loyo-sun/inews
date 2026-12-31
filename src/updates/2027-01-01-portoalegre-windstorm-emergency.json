@@ -1,0 +1,20 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2027-01-01T04:13:42+08:00",
+  "text": "12月31日，巴西阿雷格里港市政府发布法令，宣布全市进入二级紧急状态，授权民防部门协调各市政机构救灾和重建。30日当地阵风时速超过100公里。市政府通报，供电线路受损，市供排水部门有25座站点一度因停电停运。",
+  "sources": [
+    {
+      "name": "阿雷格里港市政府",
+      "url": "https://prefeitura.poa.br/gp/noticias/porto-alegre-decreta-situacao-de-emergencia-apos-temporal-com-ventos-superiores-100-kmh"
+    },
+    {
+      "name": "MetSul Meteorologia",
+      "url": "https://metsul.com/2026-12-31-porto-alegre-emergencia-temporal/"
+    },
+    {
+      "name": "巴西通讯社（Agência Brasil）",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/porto-alegre-decreta-situacao-de-emergencia-apos-temporal"
+    }
+  ],
+  "draft": false
+}
