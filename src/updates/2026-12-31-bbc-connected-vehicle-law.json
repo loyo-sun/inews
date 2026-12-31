@@ -1,0 +1,20 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2026-12-31T16:00:22+08:00",
+  "text": "12月31日，英国广播公司援引白宫消息报道，美国总统特朗普已签署《联网汽车安全法》，原则上禁止中国汽车在美国生产和销售，销售禁令至少持续至2042年。该法还涉及与俄罗斯、伊朗和朝鲜有关的车辆，以及部分汽车软件和硬件。",
+  "sources": [
+    {
+      "name": "英国广播公司（BBC）",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o"
+    },
+    {
+      "name": "日本广播协会（NHK）",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99716"
+    },
+    {
+      "name": "英国《卫报》与路透社",
+      "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+    }
+  ],
+  "draft": false
+}
