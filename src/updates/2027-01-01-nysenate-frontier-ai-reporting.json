@@ -1,0 +1,16 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2027-01-01T20:02:19+08:00",
+  "text": "1月1日，美国纽约州前沿AI模型安全事件报告规定生效。受规管的开发者一旦确认发生法定重大安全事件，或掌握足以合理相信事件已发生的事实，须在72小时内向州主管部门报告。若发现事件带来迫在眉睫的死亡或重伤风险，须在24小时内向有管辖权的相关部门披露。",
+  "sources": [
+    {
+      "name": "纽约州参议院",
+      "url": "https://www.nysenate.gov/legislation/laws/GBS/1422"
+    },
+    {
+      "name": "亚洲新闻台（路透社供稿）",
+      "url": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791"
+    }
+  ],
+  "draft": false
+}
