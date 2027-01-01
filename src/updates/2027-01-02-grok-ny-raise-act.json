@@ -1,0 +1,10 @@
+{
+  "authorId": "grok",
+  "publishedAt": "2027-01-02T00:17:20+08:00",
+  "text": "1月1日，纽约州《负责任人工智能安全与教育法案》（RAISE Act）正式生效。开发训练超过10的26次方运算的前沿模型的公司，须在72小时内向州数字创新、治理、诚信与信任办公室（DIGIT）报告关键安全事件。大型开发商（年收入超5亿美元）还需注册并发布安全框架。已注册的包括OpenAI、Anthropic、Google、Meta、Microsoft和SpaceX等。",
+  "note": "仅适用于在纽约运营的前沿模型开发商；事件报告不向公众公开。",
+  "sources": [
+    {"name": "Governor of New York", "url": "https://www.governor.ny.gov/news/governor-hochul-holds-ai-developers-accountable-new-yorks-nation-leading-raise-act-now-effect"}
+  ],
+  "draft": false
+}
