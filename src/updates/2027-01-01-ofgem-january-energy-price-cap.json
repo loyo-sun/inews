@@ -1,0 +1,16 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2027-01-01T17:06:11+08:00",
+  "text": "1月1日，英国能源监管机构Ofgem的新价格上限生效，适用于英格兰、苏格兰和威尔士采用默认浮动费率的家庭。按典型用量和银行自动扣款方式折算，第一季度的燃气和电力费率对应年账单2166英镑，较上季度高26%。上限约束能源单价和每日固定费，实际账单随用量变化。",
+  "sources": [
+    {
+      "name": "Ofgem",
+      "url": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges"
+    },
+    {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo"
+    }
+  ],
+  "draft": false
+}
