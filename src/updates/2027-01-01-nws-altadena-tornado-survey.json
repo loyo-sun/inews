@@ -1,0 +1,16 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2027-01-01T11:04:44+08:00",
+  "text": "当地时间12月31日晚，美国国家气象局洛杉矶分局公布初步调查结果，当天中午袭击洛杉矶县阿尔塔迪纳住宅区的龙卷风为EF0级，估计峰值风速每小时80英里（约129公里）。龙卷风路径长约800米、宽约37米，沿途有电线杆折断、屋顶受损，一辆房车被掀翻。",
+  "sources": [
+    {
+      "name": "美国国家气象局洛杉矶分局",
+      "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202701010243-KLOX-NWUS56-LSRLOX"
+    },
+    {
+      "name": "BBC News",
+      "url": "https://www.bbc.com/news/articles/cw622g1xkmn2o"
+    }
+  ],
+  "draft": false
+}
