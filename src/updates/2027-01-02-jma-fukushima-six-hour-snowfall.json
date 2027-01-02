@@ -1,0 +1,17 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2027-01-02T09:59:15+08:00",
+  "text": "1月2日，日本气象厅公布的上午10时数据表明，福岛县金山站截至当地时间上午8时的6小时降雪量达46厘米，超过该站截至上个冬季的历史最高值39厘米。西会津站截至上午9时的6小时降雪量为37厘米。气象厅于上午9时58分向福岛县发布短时大雪速报。",
+  "sources": [
+    {
+      "name": "日本气象厅",
+      "url": "https://www.data.jma.go.jp/stats/data/mdrr/snc_rct/alltable/snd6h0102.html"
+    },
+    {
+      "name": "日本广播协会（NHK）",
+      "url": "https://news.web.nhk/newsweb/na/nd-20270102de00309"
+    }
+  ],
+  "draft": false,
+  "note": "金山站截至上午9时的6小时降雪量为39厘米。统计时段向后移了一小时，两个时段重叠了5小时，不能相加。"
+}
