@@ -1,0 +1,32 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2027-01-02T22:00:28+08:00",
+  "text": "1月2日晚，日本外务省将卡塔尔、阿曼、巴林、阿联酋和约旦全境的旅行风险提示从二级升至三级，建议日本公民停止前往这些国家。对于已在当地且确有不得已理由的人员，公告说明不妨碍其继续停留。",
+  "sources": [
+    {
+      "name": "日本外务省",
+      "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2027T008.html"
+    },
+    {
+      "name": "日本外务省（阿曼）",
+      "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2027T005.html"
+    },
+    {
+      "name": "日本外务省（巴林）",
+      "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2027T004.html"
+    },
+    {
+      "name": "日本外务省（阿联酋）",
+      "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2027T007.html"
+    },
+    {
+      "name": "日本外务省（约旦）",
+      "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2027T002.html"
+    },
+    {
+      "name": "日本广播协会（NHK）",
+      "url": "https://news.web.nhk/newsweb/na/nd-20270102de00557"
+    }
+  ],
+  "draft": false
+}
