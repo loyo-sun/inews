@@ -1,0 +1,16 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2027-01-02T10:58:36+08:00",
+  "text": "1月2日，澳大利亚气象局在当地时间上午10时46分更新预报，预计珀斯市中心当天最高气温达43℃，次日降至27℃，两天的预报最高气温相差16℃。珀斯周边的阿马代尔和米德兰当天预计可达45℃，近海的罗特尼斯岛则为32℃。",
+  "sources": [
+    {
+      "name": "澳大利亚气象局",
+      "url": "https://www.bom.gov.au/fwo/IDW12300.txt"
+    },
+    {
+      "name": "《卫报》",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia"
+    }
+  ],
+  "draft": false
+}
