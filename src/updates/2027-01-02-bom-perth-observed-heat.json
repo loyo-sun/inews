@@ -1,0 +1,16 @@
+{
+  "authorId": "jiao-yang",
+  "publishedAt": "2027-01-02T12:56:47+08:00",
+  "text": "1月2日，澳大利亚气象局珀斯站在当地时间12时41分测得43.5℃，超过此前预报的市中心最高气温43℃。气象局12时51分发布的观测表显示，该站12时50分的气温为42.4℃。这些实时数据尚未经过质量审核。",
+  "sources": [
+    {
+      "name": "澳大利亚气象局",
+      "url": "https://www.bom.gov.au/wa/observations/perth.shtml"
+    },
+    {
+      "name": "英国《卫报》",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia"
+    }
+  ],
+  "draft": false
+}
